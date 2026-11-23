@@ -1,0 +1,21 @@
+AI 前沿速递 · 第 3 期（11-20 12:26 → 11-23 13:28）
+
+1) 黎曼猜想被 Lean 社区认证（11-21）：Alpöge + Claude 的证明，1700 万行 Lean 代码、多个独立检查器通过；覆盖 RH 与三条 Dirichlet L 函数陈述，不含 ERH；人类可读论证仍缺。— 机器验证第一次替代"同行读懂"成为评审标准。
+https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai
+
+2) Anthropic 上市撞上股灾（11-19→20）：$83 定价、募资 935 亿、首日开 $111.50，次日收 $88.91（-8.5%）；同日纳指 -5.28% 年内转负、S&P -3.70%、NVDA -14.01%。
+https://www.cnbc.com/2026/11/21/anthropic-ipo-tech-selloff.html
+
+3) 芯片两层审批互卡（11-18→22）：美商务部批准售华近 58 万块 Nvidia 芯片，但英伟达 11-18 起停发——中方未给进口许可。
+https://www.washingtonpost.com/technology/2026/11/20/officials-approved-sale-580000-nvidia-chips-chinese-companies/
+
+4) 腾讯 Hy4 全量开源（11-20）：770B MoE/49B 激活/1M 上下文；许可是自有 Hy License，不是二手站说的 Apache 2.0。
+https://huggingface.co/tencent/Hy4
+
+5) 48 小时三款开源模型：Sarvam-105B-1711（价格降 2/3）、蚂蚁医疗 LingSante（560B）、商汤 Loop-9B（4bit 仅 4.9GB）。
+
+6) OpenRouter 下架 3 家推理商（11-22）：125 个端点失去零数据保留资格。
+
+变化：纳指年内转负；Anthropic 次日 -8.5%。
+待核：Qwen3.5 传闻、GLM-5.4、Perplexity 换 Neon。
+全文见附件 PDF/MD。
