@@ -1,0 +1,19 @@
+【AI 前沿速递 · 第 5 期】11-27 13:00 → 11-30 12:26
+
+1）黎曼大证明检查全部跑完（11-27）：1737 万行、两个独立内核与 lean4lean 全通过；同日还验证了 11-25 的短证明（紧凑版 794 文件/11.3 万行）。是「机器可核对」，不是「人类读得懂」。
+math.mit.edu/~drew/grh/
+
+2）DeepSeekMath-V2 开源（11-27）：685B、Apache 2.0，IMO 2025 六题解五题、Putnam 118/120〔自评〕，主打「会检查自己证明」。
+huggingface.co/deepseek-ai/DeepSeek-Math-V2
+
+3）中国电信开源 Xing4.1-Preview（11-28）：285B/激活 17B、1M 上下文，8192 张昇腾 910C + MindSpore 训练。
+huggingface.co/XingChen-AGI/Xing4.1-Preview
+
+4）Axiom 称证出全实域与 CM 域 ERH（11-29），但以三篇已发表定理为前提，尚无独立复现。
+github.com/AxiomMath/erh-totally-real
+
+5）ANT 11-27 收 91.88 美元（+10.98%），11-30 收盘后纳入 MSCI，12-01 生效；此前 11-25 曾收 77.93 处于破发。
+app2.msci.com 公告
+
+另：黄仁勋 11-24 全员会否认「特朗普促成复职」（更正第 4 期表述），12-01 闭门质询、12-03 参议院公开听证；网信办 11-27 首查 AI 素养，成年公民 47.46% 达初级以上。
+全文见附件 md。
