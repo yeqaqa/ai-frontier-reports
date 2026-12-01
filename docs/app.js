@@ -49,7 +49,7 @@ function resize(){
   stars=[];
   for(var i=0;i<200;i++) stars.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.1+.2,a:Math.random()*.12+.03,ph:Math.random()*6.28});
   parts=[];
-  models.forEach(function(m){ for(var i=0;i<14;i++) parts.push({m:m,p:Math.random(),sp:.05+Math.random()*.12,r:.5+Math.random()*1.1,a:.18+Math.random()*.4}); });
+  models.forEach(function(m){ for(var i=0;i<34;i++) parts.push({m:m,p:Math.random(),sp:.04+Math.random()*.14,r:.45+Math.random()*1.05,a:.11+Math.random()*.3}); });
   layoutMilestones();
 }
 window.addEventListener("resize",resize);

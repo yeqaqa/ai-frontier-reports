@@ -3,6 +3,7 @@
 window.DATA = {
   range: ["2026-11-01", "2026-11-30T23:59:59"],
   now: "2026-11-30",
+  updated: "2026-11-30",
   scoreDomain: [40, 68],
   yLabel: "AA 智能指数 v5.0.1（第三方，C 级来源：benchleader 汇总，非 AA 原站直读）",
   vendors: {
@@ -28,7 +29,7 @@ window.DATA = {
         ["2026-11-27", "法律动作", "在加州联邦法院反诉苹果窃取商业机密"]
       ] },
     { id: "gemini-4-neon", name: "Gemini 4 Neon", vendor: "Google", date: "2026-11-18", score: 61.0,
-      price: "$3 / $15", cache: "缓存 $0.15", ctx: "1M", tag: "单任务 $6.44", level: "A",
+      price: "$3 / $15", cache: "缓存 $0.15", ctx: "1M", tag: "单任务 $6.44", level: "A", speed: "110 t/s（第三方实测）",
       src: "https://deepmind.google/models/gemini/",
       events: [
         ["2026-11-18", "发布", "AA 61；单任务成本 $6.44（比上代低 17%）"],
