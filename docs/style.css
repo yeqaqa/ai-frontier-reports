@@ -26,16 +26,20 @@ canvas{display:block;position:fixed;inset:0;width:100%;height:100%;touch-action:
 .row .s{font-family:var(--mono);font-size:13px;color:#CFC9BE}
 .row.off{opacity:.24;cursor:default}
 .dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:7px;transform:translateY(-1px)}
-.cap{position:fixed;left:56px;right:56px;bottom:104px;border-top:1px solid var(--line);padding-top:14px;font-size:15px;color:#B9B4A9;z-index:3;pointer-events:none}
+.cap{position:fixed;left:64px;right:520px;bottom:104px;border-top:1px solid var(--line);padding-top:14px;font-size:15px;color:#B9B4A9;z-index:3;pointer-events:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cap b{color:var(--warm);font-weight:600;margin-right:14px}
 .cap .d{font-family:var(--mono);color:var(--ochre);margin-right:14px}
-.axisbar{position:fixed;left:56px;right:56px;bottom:36px;height:46px;z-index:4;cursor:ew-resize;user-select:none}
+.axisbar{position:fixed;left:64px;right:500px;bottom:36px;height:46px;z-index:4;cursor:ew-resize;user-select:none;pointer-events:none}
 .axisbar .track{position:absolute;left:0;right:0;top:26px;height:1px;background:#23262B}
 .axisbar .fill{position:absolute;left:0;top:26px;height:1px;background:linear-gradient(90deg,rgba(192,138,90,0),rgba(192,138,90,.85))}
 .axisbar .knob{position:absolute;top:19px;width:1px;height:15px;background:var(--warm);box-shadow:0 0 14px 2px rgba(255,248,236,.55)}
-.axisbar .lab{position:absolute;top:2px;font-family:var(--mono);font-size:10px;color:var(--dim);transform:translateX(-50%)}
 .hint{position:fixed;left:56px;bottom:10px;font-size:10.5px;color:#454A51;letter-spacing:.04em;z-index:3}
-/* 详情页 */
+.evtcard{display:none;position:fixed;left:64px;bottom:262px;width:520px;padding:18px 20px 16px;background:rgba(10,11,13,.96);border-left:2px solid var(--ochre);box-shadow:0 18px 50px rgba(0,0,0,.6);z-index:40}
+.evtcard .t{font-size:17px;color:var(--warm);line-height:1.4}
+.evtcard .d{font-family:var(--mono);font-size:11.5px;color:var(--ochre);margin-top:8px;letter-spacing:.04em}
+.evtcard .x{font-size:13px;color:#A9A49A;line-height:1.7;margin-top:8px}
+.evtcard .c{margin-top:12px;font-size:11.5px;color:var(--dim);cursor:pointer;letter-spacing:.06em}
+.evtcard .c:hover{color:var(--warm)}
 body.detail{overflow:auto}
 .wrap{max-width:900px;margin:0 auto;padding:56px 28px 96px}
 .back{font-size:12px;color:var(--stone);text-decoration:none;border-bottom:1px solid #2A2D33;padding-bottom:2px}
