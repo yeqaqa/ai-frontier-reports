@@ -210,7 +210,7 @@ var last = 0;
 function loop(ts){
   var dt = last ? Math.min((ts-last)/1000, .05) : .016; last = ts;
   if(playing){ targetT += dt * (t1-t0)/38; if(targetT >= t1){ targetT = t1; playing = false; } }
-  if(Math.abs(targetT - nowT) > 40) nowT = lerp(nowT, targetT, .14); else nowT = targetT;
+  nowT = lerp(nowT, targetT, .18); if(Math.abs(targetT - nowT) < 300) nowT = targetT;
   draw(dt); syncDOM();
   requestAnimationFrame(loop);
 }
