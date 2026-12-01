@@ -1,0 +1,91 @@
+/* 第二板块：谁在说 · 谁在赌 · 谁该选 */
+html,body{height:auto!important;min-height:100%;overflow-y:auto!important;overflow-x:hidden!important}
+.hd,.tr,.rank,.cap,.axisbar,.hint,.go,#cue{transition:opacity .35s ease}
+body.scrolled .hd,body.scrolled .tr,body.scrolled .rank,body.scrolled .cap,
+body.scrolled .axisbar,body.scrolled .hint,body.scrolled .go,body.scrolled #cue{opacity:0;pointer-events:none}
+
+#cue{position:fixed;left:0;right:0;bottom:64px;text-align:center;font-size:11.5px;letter-spacing:.12em;color:#6E747B;z-index:3}
+#cue b{color:#C08A5A;font-weight:400}
+
+#band2{position:relative;z-index:5;margin-top:100vh;background:#0A0B0D;padding-bottom:120px}
+.b2{max-width:1180px;margin:0 auto;padding:0 56px}
+.b2head{padding:96px 0 56px;border-bottom:1px solid #23262B}
+.b2head .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;color:#54585E}
+.b2head h2{margin:14px 0 0;font-size:clamp(28px,3.4vw,44px);font-weight:600;letter-spacing:.01em;line-height:1.15}
+.b2head .sub{margin:16px 0 0;font-size:14.5px;line-height:1.85;color:#A9A49A;max-width:720px}
+.b2head .sub b{color:#EDE9E1;font-weight:600}
+
+section.sec{padding:64px 0 8px;border-bottom:1px solid #1A1C20}
+.sec .sh{display:flex;align-items:baseline;gap:18px;margin-bottom:34px}
+.sec .sh .n{font-family:var(--mono);font-size:11px;color:#C08A5A;letter-spacing:.1em}
+.sec .sh h3{margin:0;font-size:21px;font-weight:600;letter-spacing:.01em}
+.sec .sh .tip{margin-left:auto;font-size:11.5px;color:#54585E;letter-spacing:.04em}
+
+/* 2.1 模型 */
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:0 52px}
+.mc{padding:24px 0 28px;border-top:1px solid #1A1C20}
+.mc:first-child,.mc:nth-child(2),.mc:nth-child(3){border-top:none}
+.mch{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.mch .r{font-family:var(--mono);font-size:11px;color:#54585E}
+.mch h4{margin:0;font-size:17px;font-weight:600}
+.mch .vg{font-size:11px;color:#8B8F87;letter-spacing:.06em}
+.mc .pers{margin:10px 0 0;font-size:13.5px;line-height:1.7;color:#CFC9BE}
+.mc .fit{margin-top:14px}
+.mc .fit .lab{font-size:10px;letter-spacing:.14em;color:#54585E}
+.mc .fit ul{margin:8px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 8px}
+.mc .fit li{font-size:12px;color:#B9B4A9;border:1px solid #23262B;padding:4px 9px}
+.mc .avoid{margin:12px 0 0;font-size:12.5px;line-height:1.65;color:#8B8F87}
+.mc .avoid b{color:#C08A5A;font-weight:400;margin-right:6px}
+.mcf{display:flex;align-items:baseline;gap:10px;margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.05)}
+.mcf .pr{font-family:var(--mono);font-size:14px;color:#EDE9E1}
+.mcf .px{font-size:11px;color:#54585E}
+.mcf a{margin-left:auto;font-size:11.5px;color:#8B8F87;text-decoration:none;border-bottom:1px solid #23262B;padding-bottom:2px}
+.mcf a:hover{color:#EDE9E1}
+.unm{margin-top:40px;font-size:12.5px;line-height:2;color:#6E747B}
+.unm b{color:#8B8F87;font-weight:400;letter-spacing:.1em;font-size:10px;display:block;margin-bottom:6px}
+
+/* 2.2 各界 */
+.vgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 30px}
+@media (max-width:1460px){.vgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 44px}}
+@media (max-width:900px){.vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.vcol{border-top:1px solid #23262B;padding-top:16px}
+.vcol header{margin-bottom:20px}
+.vcol header .vf{display:block;font-size:13px;color:#EDE9E1;letter-spacing:.04em}
+.vcol header em{display:block;margin-top:6px;font-style:normal;font-size:10.5px;color:#54585E;line-height:1.6}
+.vc{padding-bottom:24px;margin-bottom:24px;border-bottom:1px solid rgba(255,255,255,.04)}
+.vc:last-child{border-bottom:none}
+.vc .who{font-size:11.5px;line-height:1.6;color:#8B8F87}
+.vc .who b{color:#CFC9BE;font-weight:600}
+.vc blockquote{margin:10px 0 0;font-size:13.5px;line-height:1.75;color:#E4DFD6}
+.vc .rd{margin-top:10px;font-size:12px;line-height:1.7;color:#8B8F87;padding-left:10px;border-left:1px solid #2A2D33}
+.vc .rd span{display:inline-block;font-size:9.5px;letter-spacing:.1em;color:#C08A5A;margin-right:6px}
+.vc .s{display:inline-block;margin-top:10px;font-size:10.5px;color:#54585E;text-decoration:none;letter-spacing:.04em}
+.vc .s:hover{color:#EDE9E1}
+
+/* 2.3 赌注 */
+.bet{display:grid;grid-template-columns:190px 1fr 250px;gap:0 36px;padding:22px 0;border-top:1px solid #1A1C20}
+.bet:first-child{border-top:none}
+.bet .l h4{margin:0;font-size:15px;font-weight:600}
+.bet .l span{display:block;margin-top:5px;font-size:11px;color:#8B8F87}
+.bet .l .tp{color:#C08A5A;letter-spacing:.04em}
+.bet blockquote{margin:0;font-size:14px;line-height:1.8;color:#E4DFD6}
+.bet blockquote em{display:block;margin-top:6px;font-style:normal;font-size:11px;color:#54585E;line-height:1.6}
+.bet .note{margin-top:9px;font-size:11.5px;line-height:1.7;color:#7C8288}
+.bet .r{text-align:right;font-family:var(--mono);font-size:12px;color:#CFC9BE}
+.bet .r i{font-style:normal;color:#54585E;margin-right:8px;font-family:var(--cn);font-size:10.5px;letter-spacing:.06em}
+.bet .r div+div{margin-top:7px}
+.bet .r .st{font-family:var(--cn);font-size:11.5px;padding:2px 8px;border:1px solid #2A2D33;color:#B9B4A9}
+.bet .r .st.chg{color:#C08A5A;border-color:rgba(192,138,90,.4)}
+.bet .r .st.now{color:#8FB6C9;border-color:rgba(143,182,201,.3)}
+.bet .r a{display:inline-block;margin-top:8px;font-size:10.5px;color:#54585E;text-decoration:none}
+.bet .r a:hover{color:#EDE9E1}
+
+/* 2.4 分歧图 */
+.mapwrap{margin-top:6px}
+.mapwrap svg{width:100%;height:auto;display:block}
+.mapnote{margin-top:16px;font-size:11.5px;line-height:1.8;color:#6E747B}
+
+.b2foot{padding-top:52px;font-size:11.5px;line-height:1.9;color:#54585E}
+.b2foot a{color:#8B8F87;text-decoration:none;border-bottom:1px solid #23262B}
+@media (max-width:1100px){.vgrid{grid-template-columns:repeat(2,1fr)}.bet{grid-template-columns:1fr;gap:12px}.bet .r{text-align:left}}
+@media (max-width:720px){.b2{padding:0 22px}.mgrid{grid-template-columns:1fr}.vgrid{grid-template-columns:1fr}}
