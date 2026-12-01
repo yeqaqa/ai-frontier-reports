@@ -110,7 +110,8 @@ function rowFor(x, label){
 if(prev) gb += rowFor(prev, "上一款");
 gb += rowFor(m, "本款");
 if(nxt) gb += rowFor(nxt, nxt.date === m.date ? "同门 · 同日" : "下一款");
-el("gen").innerHTML = gh + gb + "</tbody>";
+el("gen").innerHTML = (kin.length > 1) ? (gh + gb + "</tbody>")
+  : ("<thead><tr><th>说明</th></tr></thead><tbody><tr><td>本库目前只收录了 " + esc(m.vendor) + " 的 1 款模型，代际差无法比较；补进新版本后这里会自动出现上下代对照。</td></tr></tbody>");
 
 el("srcs").innerHTML = '<a class="src" href="' + m.src + '" target="_blank" rel="noopener">' + m.src + '</a>';
 
