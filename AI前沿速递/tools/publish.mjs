@@ -6,7 +6,7 @@ import path from 'node:path'
 import { execFileSync } from 'node:child_process'
 
 const REPO = process.env.GH_REPO || 'yeqaqa/ai-frontier-reports'
-const ROOTS = ['README.md', 'AI前沿速递', 'AI进步汇报表']
+const ROOTS = ['README.md', 'AI前沿速递', 'AI进步汇报表', 'docs']
 
 const token = (process.env.GH_TOKEN || '').trim()
   || execFileSync('gh', ['auth', 'token'], { encoding: 'utf8' }).trim()

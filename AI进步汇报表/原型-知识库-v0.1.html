@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>AI 进步 · 知识库原型 v0.1</title>
+<style>
+  :root{--paper:#E7E8E3;--ink:#17211F;--ink2:#59635E;--ink3:#8A9188;--rule:#C3C7BD;--wash:#F1F1EC;--accent:#A2661D;--accent-wash:#EFE4D2;--dim:#BFC3B8}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","Segoe UI",sans-serif;font-size:14px;line-height:1.6}
+  .mono{font-family:Consolas,"Cascadia Mono",monospace;font-variant-numeric:tabular-nums}
+  .wrap{max-width:1240px;margin:0 auto;padding:36px 44px 70px}
+  header{display:flex;align-items:flex-end;gap:32px;border-bottom:2px solid var(--ink);padding-bottom:14px}
+  h1{margin:0;font-size:30px;letter-spacing:-.02em;line-height:1.1}
+  h1 small{display:block;font-size:12.5px;color:var(--ink2);font-weight:400;margin-top:7px;letter-spacing:0}
+  .search{margin-left:auto;display:flex;align-items:center;gap:8px}
+  .search input{border:0;border-bottom:1px solid var(--ink);background:transparent;padding:6px 2px;font-size:13px;width:240px;color:var(--ink);outline:none;font-family:inherit}
+  .search input::placeholder{color:var(--ink3)}
+
+  .bar{display:flex;align-items:center;gap:14px;margin:18px 0 6px}
+  .bar .lbl{font-size:11px;color:var(--ink3)}
+  .bar input[type=range]{flex:1;accent-color:var(--accent)}
+  .bar .date{font-size:13px;min-width:96px}
+  .btn{border:1px solid var(--rule);background:var(--wash);padding:3px 10px;font-size:11.5px;color:var(--ink2);cursor:pointer;font-family:inherit}
+  .btn:hover{border-color:var(--ink2);color:var(--ink)}
+
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+  .chip{border:1px solid var(--rule);background:transparent;padding:2px 9px;font-size:11.5px;color:var(--ink2);cursor:pointer;font-family:inherit;display:flex;align-items:center;gap:6px}
+  .chip b{font-weight:600;color:var(--ink)}
+  .chip .sw{width:14px;height:0;border-top-width:2px;border-top-style:solid;border-color:var(--ink)}
+  .chip.off{opacity:.35}
+  .chip.sel{border-color:var(--accent);background:var(--accent-wash)}
+
+  .chart{position:relative;margin-top:6px}
+  svg{display:block;width:100%;height:auto;overflow:visible}
+  .note{font-size:11px;color:var(--ink3);margin-top:6px}
+
+  .grid2{display:grid;grid-template-columns:1.35fr 1fr;gap:34px;margin-top:30px;align-items:start}
+  h2{font-size:14px;margin:0 0 2px;font-weight:600}
+  .sub{font-size:11.5px;color:var(--ink2);margin:0 0 12px}
+  .lane-h{font-size:10.5px;color:var(--ink3);letter-spacing:.08em;margin:14px 0 4px;border-bottom:1px solid var(--rule);padding-bottom:3px}
+  .ev{padding:7px 0 7px 10px;border-left:2px solid var(--rule);margin-bottom:2px}
+  .ev.big{border-left-color:var(--accent)}
+  .ev .d{font-size:10.5px;color:var(--ink3)}
+  .ev .t{font-size:13px}
+  .ev .n{font-size:11.5px;color:var(--ink2)}
+  .ev mark{background:var(--accent-wash);color:var(--ink)}
+
+  table{width:100%;border-collapse:collapse;font-size:12px}
+  th{text-align:left;font-weight:600;font-size:10.5px;color:var(--ink3);border-bottom:1px solid var(--ink);padding:6px 6px 6px 0;white-space:nowrap}
+  td{border-bottom:1px solid var(--rule);padding:6px 6px 6px 0;vertical-align:top}
+  td.num{text-align:right;font-family:Consolas,monospace}
+  tr.dim td{color:var(--ink3)}
+  tr.hl td{background:var(--accent-wash)}
+
+  .view{padding:10px 0;border-bottom:1px solid var(--rule)}
+  .view .who{font-size:12.5px}
+  .view .role{font-size:11px;color:var(--ink3)}
+  .view .q{font-size:12.5px;color:var(--ink2);margin-top:3px}
+  .view .q mark{background:var(--accent-wash);color:var(--ink)}
+
+  .arch{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+  .arch .ep{border:1px solid var(--rule);padding:6px 10px;font-size:11.5px;color:var(--ink2);cursor:pointer;background:transparent;font-family:inherit}
+  .arch .ep b{display:block;color:var(--ink);font-size:12.5px}
+  .arch .ep.on{border-color:var(--accent);background:var(--accent-wash)}
+  .empty{font-size:12px;color:var(--ink3);padding:10px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>AI 进步 · 知识库原型 <span style="font-size:14px;color:var(--ink3)">v0.1</span>
+      <small>5 期速递 → 25 条事件 · 11 款模型 · 10 位各界表态 ｜ 拖动下面滑杆回到任意一天，看当时的排名与事件</small>
+    </h1>
+    <div class="search"><input id="q" placeholder="搜模型、机构、关键词…" autocomplete="off"><span class="mono" id="qhit" style="font-size:11px;color:var(--ink3)"></span></div>
+  </header>
+
+  <div class="bar">
+    <span class="lbl">截止</span>
+    <input id="cut" type="range" min="1" max="30" value="30">
+    <span class="date mono" id="cutlab">11-30</span>
+    <button class="btn" id="play">播放</button>
+    <button class="btn" id="reset">回到最新</button>
+  </div>
+
+  <div class="chips" id="chips"></div>
+  <div class="chart"><svg id="svg" viewBox="0 0 1120 330" preserveAspectRatio="xMinYMin meet"></svg></div>
+  <div class="note" id="chartnote"></div>
+
+  <div class="grid2">
+    <div>
+      <h2>事件流</h2>
+      <p class="sub" id="evsub">按泳道分组，只显示截止日之前发生的</p>
+      <div id="events"></div>
+    </div>
+    <div>
+      <h2>排名与参数</h2>
+      <p class="sub" id="tabsub">按截止日重算：当日已发布且有第三方分数的模型</p>
+      <div id="table"></div>
+      <h2 style="margin-top:26px">各界表态</h2>
+      <p class="sub">谁 + 哪天 + 什么位置 + 利益相关</p>
+      <div id="views"></div>
+      <h2 style="margin-top:26px">归档</h2>
+      <p class="sub">点一期，回到那期的截止日</p>
+      <div class="arch" id="arch"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+var MODELS = [
+ {id:'fable52', name:'Claude Fable 5.2', short:'Fable 5.2', vendor:'Anthropic', score:64.8, date:'2026-11-09', price:'$8 / $40', ctx:'1M', grade:'B'},
+ {id:'astra',   name:'GPT-6.2 Astra', short:'Astra', vendor:'OpenAI', score:62.2, date:'2026-11-17', price:'$8 / $40', ctx:'1.05M', grade:'B'},
+ {id:'neon',    name:'Gemini 4 Neon', short:'Neon', vendor:'Google', score:61, date:'2026-11-18', price:'$3 / $15', ctx:'1M', grade:'B'},
+ {id:'sol',     name:'GPT-6.2 Sol', short:'Sol', vendor:'OpenAI', score:57, date:'2026-11-17', price:'$2 / $10', ctx:'1M', grade:'B'},
+ {id:'hydrogen',name:'Gemini 4 Hydrogen', short:'Hydrogen', vendor:'Google', score:54, date:'2026-11-12', price:'$1.50 / $7.50', ctx:'1M', grade:'B'},
+ {id:'qwen4max',name:'Qwen4-Max', short:'Qwen4-Max', vendor:'阿里', score:43, date:'2026-11-16', price:'未获取', ctx:'1M', grade:'C'},
+ {id:'hy4',     name:'腾讯 Hy4', short:'Hy4', vendor:'腾讯', score:null, date:'2026-11-04', price:'开源', ctx:'1M', grade:'A'},
+ {id:'glm54',   name:'GLM-5.4', short:'GLM-5.4', vendor:'智谱', score:null, date:'2026-11-23', price:'订阅制', ctx:'1M', grade:'A'},
+ {id:'mathv2',  name:'DeepSeekMath-V2', short:'Math-V2', vendor:'深度求索', score:null, date:'2026-11-27', price:'开源', ctx:'108K', grade:'A'},
+ {id:'magi2',   name:'MAGI-2', short:'MAGI-2', vendor:'Sand.ai', score:null, date:'2026-11-25', price:'¥0.5/秒', ctx:'—', grade:'B'},
+ {id:'xing41',  name:'Xing4.1', short:'Xing4.1', vendor:'中国电信', score:null, date:'2026-11-28', price:'开源', ctx:'1M', grade:'A'}
+];
+
+var EVENTS = [
+ {d:'2026-11-04', day:4, lane:'model', m:'hy4', t:'腾讯 Hy4 正式版上线', n:'首次加入视觉与 computer use', star:false},
+ {d:'2026-11-09', day:9, lane:'model', m:'fable52', t:'Claude Fable 5.2 发布', n:'AA 64.8，全月最高；$8 / $40', star:true},
+ {d:'2026-11-11', day:11, lane:'policy', t:'北京具身智能行动方案', n:'2026–2028，考核企业数与场景', star:false},
+ {d:'2026-11-12', day:12, lane:'model', m:'hydrogen', t:'Gemini 4 Hydrogen 发布', n:'$1.50 / $7.50，1M 全窗同价', star:false},
+ {d:'2026-11-14', day:14, lane:'capital', t:'英伟达 Q3 财报', n:'营收 1158 亿，同比 +103%', star:false},
+ {d:'2026-11-16', day:16, lane:'model', m:'qwen4max', t:'阿里 Qwen4-Max 发布', n:'2.4 万亿参数，1M 上下文', star:false},
+ {d:'2026-11-17', day:17, lane:'model', m:'astra', t:'GPT-6.2 Astra / Sol 发布', n:'AA 62.2；缓存输入降到 $0.40', star:true},
+ {d:'2026-11-18', day:18, lane:'model', m:'neon', t:'Gemini 4 Neon 发布', n:'AA 61，单任务 $6.44（−17%）', star:false},
+ {d:'2026-11-19', day:19, lane:'capital', t:'Anthropic 纳斯达克挂牌', n:'定价 $83，首日开 $111.50', star:true},
+ {d:'2026-11-20', day:20, lane:'model', m:'hy4', t:'腾讯 Hy4 全量开源 770B', n:'激活 49B，Hy License', star:false},
+ {d:'2026-11-20', day:20, lane:'capital', t:'纳指 −5.28%，年内转负', n:'芯片板块 2001 年以来最差一周', star:false},
+ {d:'2026-11-20', day:20, lane:'policy', t:'美批准向中国售 58 万块芯片', n:'中方未给进口许可，仍卡住', star:false},
+ {d:'2026-11-21', day:21, lane:'research', t:'Lean 社区认证黎曼证明', n:'“完全确信”，1700 万行', star:true},
+ {d:'2026-11-22', day:22, lane:'policy', t:'OpenRouter 下架 3 家供应商', n:'125 个端点失去零数据保留资格', star:false},
+ {d:'2026-11-23', day:23, lane:'model', m:'glm54', t:'智谱 GLM-5.4 发布', n:'28 层跑两遍，1M', star:false},
+ {d:'2026-11-23', day:23, lane:'capital', t:'NVDA 单日 +31.48%', n:'黄仁勋复职，市值 3.98 万亿', star:true},
+ {d:'2026-11-24', day:24, lane:'capital', t:'ANT 跌破发行价', n:'四个交易日抹去缓冲', star:false},
+ {d:'2026-11-24', day:24, lane:'model', t:'三款开源同日落地', n:'Ling-3.2-air / Loop-9B / Bonsai 2.5', star:false},
+ {d:'2026-11-25', day:25, lane:'model', m:'magi2', t:'Sand.ai MAGI-2 发布', n:'480B，视频 ¥0.5/秒', star:false},
+ {d:'2026-11-26', day:26, lane:'policy', t:'服贸「十五五」规划设 AI 专节', n:'大模型服务出海首次入文', star:false},
+ {d:'2026-11-27', day:27, lane:'model', m:'mathv2', t:'DeepSeekMath-V2 开源', n:'685B，Apache 2.0，IMO 金牌级', star:true},
+ {d:'2026-11-27', day:27, lane:'research', t:'黎曼全部检查跑完', n:'两独立内核 + lean4lean 全通过', star:true},
+ {d:'2026-11-27', day:27, lane:'research', t:'短证明同日过验', n:'紧凑版 11.3 万行', star:false},
+ {d:'2026-11-27', day:27, lane:'capital', t:'ANT 回 91.88', n:'+10.98%，重回发行价上方', star:false},
+ {d:'2026-11-28', day:28, lane:'model', m:'xing41', t:'中国电信 Xing4.1 开放权重', n:'285B，8192 张昇腾训练', star:false},
+ {d:'2026-11-29', day:29, lane:'research', t:'Axiom 称证出全实域 ERH', n:'以三篇已发表定理为前提', star:false},
+ {d:'2026-11-30', day:30, lane:'capital', t:'MSCI 纳入生效', n:'12-01 起被动资金进', star:false}
+];
+
+var VIEWS = [
+ {d:'2026-11-20', day:20, who:'陶哲轩', role:'UCLA，菲尔兹奖', q:'把今年三项 AI 数学结果按“可消化程度”排序，黎曼排最后：只有一份巨大的、仅有 Lean 的证明。'},
+ {d:'2026-11-20', day:20, who:'Kevin Buzzard', role:'帝国理工', q:'还需一次 comparator run 确认代码里陈述的确实是黎曼猜想，社区还在等。'},
+ {d:'2026-11-21', day:21, who:'邓煜', role:'芝加哥大学，2026 菲尔兹奖', q:'若证明正确，预计一个月内出现人类勉强可读的版本；此前不评论。'},
+ {d:'2026-11-21', day:21, who:'吴宝珠', role:'2010 菲尔兹奖', q:'认可证明，但“数学研究即将终结”言过其实。〔B 级转述〕'},
+ {d:'2026-11-22', day:22, who:'Andrew Granville', role:'蒙特利尔大学（利益相关：长期质疑 AI 数学）', q:'材料“残缺混乱”，并把发布时点与 Anthropic 股价下跌挂钩。'},
+ {d:'2026-11-22', day:22, who:'Jay Obernolte', role:'美国众议员（R-CA），GAIA 法案起草人', q:'对两党 AI 法案在本届国会通过“乐观”；讨论稿仍无表决安排。'},
+ {d:'2026-11-23', day:23, who:'黄仁勋', role:'英伟达 CEO', q:'“政府最高层希望我回来”与特朗普“促成”说法“完全不实”，董事会独立评估。'},
+ {d:'2026-11-23', day:23, who:'特朗普', role:'美国总统', q:'把 11-03 中期选举后 6 万亿美元市值蒸发归咎于民主党胜选。'},
+ {d:'2026-11-24', day:24, who:'James Maynard', role:'牛津大学', q:'“如果完全经得起检验，那显然是数学史上的一座里程碑。”'},
+ {d:'2026-11-26', day:26, who:'Pew 研究中心', role:'民调，2026-08 发布，样本 18–29 岁', q:'55% 对 AI“担忧多于兴奋”，首次过半；73% 认为 20 年内岗位减少。'}
+];
+
+var EPISODES = [
+ {n:'第 1 期', d:'2026-11-03 → 11-16', day:16, cnt:5},
+ {n:'第 2 期', d:'2026-11-16 → 11-20', day:20, cnt:4},
+ {n:'第 3 期', d:'2026-11-20 → 11-23', day:23, cnt:5},
+ {n:'第 4 期', d:'2026-11-23 → 11-27', day:27, cnt:7},
+ {n:'第 5 期', d:'2026-11-27 → 11-30', day:30, cnt:8}
+];
+
+var LANES = [['model','模型发布'],['capital','资本与算力'],['policy','政策与治理'],['research','研究与能力']];
+var state = {cut:30, sel:null, hidden:{}, q:''};
+var DASH = {fable52:'', astra:'6 3', neon:'2 3', sol:'10 3 2 3', hydrogen:'1 3', qwen4max:'4 2 1 2'};
+
+function dayOf(d){var p=d.split('-');return parseInt(p[2],10);}
+function mmdd(d){var p=d.split('-');return p[1]+'-'+p[2];}
+function fmt(n){return n.toFixed(1);}
+
+function visModels(){
+  return MODELS.filter(function(m){ return m.score!==null && dayOf(m.date)<=state.cut && !state.hidden[m.id]; });
+}
+function allModelsUpTo(){
+  return MODELS.filter(function(m){ return dayOf(m.date)<=state.cut && !state.hidden[m.id]; });
+}
+
+function renderChart(){
+  var L=56,R=176,T=20,B=38,W=1120,H=330;
+  var iw=W-L-R, ih=H-T-B;
+  var y0=40, y1=68;
+  function X(day){ return L + (day-1)/29*iw; }
+  function Y(s){ return T + (y1-s)/(y1-y0)*ih; }
+  var out='';
+  // grid
+  [40,45,50,55,60,65].forEach(function(g){
+    out+='<line x1="'+L+'" x2="'+(L+iw)+'" y1="'+Y(g)+'" y2="'+Y(g)+'" stroke="#C3C7BD" stroke-width="0.6" stroke-dasharray="1 4"></line>';
+    out+='<text x="'+(L-10)+'" y="'+(Y(g)+4)+'" text-anchor="end" font-size="10" fill="#8A9188" font-family="Consolas,monospace">'+g+'</text>';
+  });
+  // weeks
+  [[1,'W1'],[8,'W2'],[15,'W3'],[22,'W4'],[29,'W5']].forEach(function(w){
+    out+='<line x1="'+X(w[0])+'" x2="'+X(w[0])+'" y1="'+T+'" y2="'+(T+ih)+'" stroke="#C3C7BD" stroke-width="0.6"></line>';
+    out+='<text x="'+(X(w[0])+4)+'" y="'+(T+ih+16)+'" font-size="10" fill="#8A9188" font-family="Consolas,monospace">'+w[1]+'</text>';
+  });
+  out+='<line x1="'+L+'" x2="'+(L+iw)+'" y1="'+(T+ih)+'" y2="'+(T+ih)+'" stroke="#17211F" stroke-width="1"></line>';
+  // cutoff line
+  out+='<line x1="'+X(state.cut)+'" x2="'+X(state.cut)+'" y1="'+T+'" y2="'+(T+ih)+'" stroke="#A2661D" stroke-width="1.5"></line>';
+  out+='<text x="'+X(state.cut)+'" y="'+(T-6)+'" text-anchor="middle" font-size="10" fill="#A2661D" font-family="Consolas,monospace">11-'+String(state.cut).padStart(2,'0')+'</text>';
+
+  var vis=visModels();
+  var sel=state.sel;
+  vis.forEach(function(m){
+    var d=dayOf(m.date);
+    var on = !sel || sel===m.id;
+    var col = (!sel||sel===m.id) ? (sel===m.id?'#A2661D':'#17211F') : '#BFC3B8';
+    var x=X(d), y=Y(m.score);
+    // dashed continuation to cutoff (no measurement)
+    if(state.cut>d){
+      out+='<line x1="'+x+'" x2="'+X(state.cut)+'" y1="'+y+'" y2="'+y+'" stroke="'+col+'" stroke-width="1" stroke-dasharray="2 5" opacity="'+(on?0.5:0.25)+'"></line>';
+    }
+    out+='<line x1="'+x+'" x2="'+x+'" y1="'+(y-9)+'" y2="'+(y+9)+'" stroke="'+col+'" stroke-width="'+(sel===m.id?2:1)+'"></line>';
+    out+='<circle cx="'+x+'" cy="'+y+'" r="4" fill="'+(sel===m.id?'#A2661D':'#17211F')+'" opacity="'+(on?1:0.3)+'" stroke="#E7E8E3" stroke-width="2"></circle>';
+    out+='<text x="'+(x+(sel===m.id?8:7))+'" y="'+(y-8)+'" font-size="10.5" font-weight="600" fill="'+col+'" opacity="'+(on?1:0.45)+'">'+m.short+'</text>';
+    out+='<text x="'+(x+(sel===m.id?8:7))+'" y="'+(y+16)+'" font-size="11" font-family="Consolas,monospace" fill="'+col+'" opacity="'+(on?0.85:0.4)+'">'+fmt(m.score)+'</text>';
+  });
+  document.getElementById('svg').innerHTML=out;
+  var scored=vis.length, total=allModelsUpTo().length;
+  document.getElementById('chartnote').innerHTML='纵轴＝AA 智能指数 v5.0.1（第三方，C 级来源）× 横轴＝日期。实心圆＝实测分数，虚线＝之后没有新的公开测量，<b>不代表没进步</b>。当前视图里 '+total+' 款模型只有 '+scored+' 款有可比分数——这是这套系统最大的数据缺口。';
+}
+
+function renderChips(){
+  var h='';
+  MODELS.forEach(function(m){
+    var off=state.hidden[m.id]?' off':'';
+    var sel=state.sel===m.id?' sel':'';
+    var has=m.score!==null;
+    h+='<button class="chip'+off+sel+'" data-m="'+m.id+'"><span class="sw" style="border-top-style:'+(has?'solid':'dashed')+';opacity:'+(has?1:0.4)+'"></span>'+m.short+(has?'':'<span style="color:#8A9188;font-size:10px"> 未测</span>')+'</button>';
+  });
+  document.getElementById('chips').innerHTML=h;
+  Array.prototype.forEach.call(document.querySelectorAll('.chip'),function(b){
+    b.onclick=function(e){
+      var id=b.getAttribute('data-m');
+      if(e.shiftKey){ state.hidden[id]=!state.hidden[id]; }
+      else { state.sel = state.sel===id?null:id; }
+      renderAll();
+    };
+  });
+}
+
+function hl(text,q){
+  if(!q) return text;
+  var i=text.toLowerCase().indexOf(q.toLowerCase());
+  if(i<0) return text;
+  return text.slice(0,i)+'<mark>'+text.slice(i,i+q.length)+'</mark>'+text.slice(i+q.length);
+}
+function match(t,q){ return !q || t.toLowerCase().indexOf(q.toLowerCase())>=0; }
+
+function renderEvents(){
+  var q=state.q;
+  var list=EVENTS.filter(function(e){ return e.day<=state.cut; });
+  if(state.sel) list=list.filter(function(e){ return e.m===state.sel; });
+  if(q) list=list.filter(function(e){ return match(e.t+' '+e.n+' '+(e.m?e.m:''),q); });
+  var h='';
+  if(!list.length) h='<div class="empty">这个截止日、这个筛选下没有事件。</div>';
+  LANES.forEach(function(l){
+    var sub=list.filter(function(e){ return e.lane===l[0]; });
+    if(!sub.length) return;
+    h+='<div class="lane-h">'+l[1]+'</div>';
+    sub.forEach(function(e){
+      h+='<div class="ev'+(e.star?' big':'')+'"><div class="d mono">'+e.d+(e.star?' ★':'')+'</div>'+
+         '<div class="t">'+hl(e.t,q)+'</div><div class="n">'+hl(e.n,q)+'</div></div>';
+    });
+  });
+  document.getElementById('events').innerHTML=h;
+  document.getElementById('evsub').textContent = state.sel ? ('只看 '+MODELS.filter(function(m){return m.id===state.sel})[0].name+'（点 chip 取消）') : '按泳道分组，只显示截止日之前发生的';
+}
+
+function renderTable(){
+  var q=state.q;
+  var ms=allModelsUpTo().slice().sort(function(a,b){
+    if(a.score===null&&b.score===null) return a.date<b.date?1:-1;
+    if(a.score===null) return 1; if(b.score===null) return -1;
+    return b.score-a.score;
+  });
+  if(q) ms=ms.filter(function(m){ return match(m.name+' '+m.vendor+' '+m.price,q); });
+  var h='<table><thead><tr><th>#</th><th>模型</th><th>分数</th><th>输入价</th><th>上下文</th></tr></thead><tbody>';
+  var rank=0;
+  ms.forEach(function(m){
+    if(m.score!==null) rank++;
+    h+='<tr class="'+(state.sel===m.id?'hl':'')+'"><td class="num">'+(m.score!==null?rank:'—')+'</td><td>'+hl(m.name,q)+'<div style="font-size:10.5px;color:#8A9188">'+m.vendor+'</div></td>'+
+       '<td class="num">'+(m.score!==null?fmt(m.score):'—')+'</td><td class="num" style="font-size:11px">'+m.price+'</td><td class="num" style="font-size:11px">'+m.ctx+'</td></tr>';
+  });
+  h+='</tbody></table>';
+  document.getElementById('table').innerHTML=h;
+  var newest=Math.max.apply(null,ms.map(function(m){return dayOf(m.date);}));
+  document.getElementById('tabsub').textContent='截止 11-'+String(state.cut).padStart(2,'0')+'：'+ms.length+' 款已发布，其中 '+(ms.filter(function(m){return m.score!==null}).length)+' 款有第三方分数';
+}
+
+function renderViews(){
+  var q=state.q;
+  var list=VIEWS.filter(function(v){ return v.day<=state.cut; });
+  if(q) list=list.filter(function(v){ return match(v.who+' '+v.role+' '+v.q,q); });
+  var h='';
+  if(!list.length) h='<div class="empty">这个截止日还没有记录到的表态。</div>';
+  list.forEach(function(v){
+    h+='<div class="view"><div class="who">'+hl(v.who,q)+' <span class="role">'+v.role+' · '+v.d+'</span></div><div class="q">'+hl(v.q,q)+'</div></div>';
+  });
+  document.getElementById('views').innerHTML=h;
+}
+
+function renderArch(){
+  var h='';
+  EPISODES.forEach(function(e){
+    h+='<button class="ep'+(state.cut===e.day?' on':'')+'" data-d="'+e.day+'"><b>'+e.n+'</b>'+e.d+'<br>'+e.cnt+' 条事件</button>';
+  });
+  document.getElementById('arch').innerHTML=h;
+  Array.prototype.forEach.call(document.querySelectorAll('.ep'),function(b){
+    b.onclick=function(){ state.cut=parseInt(b.getAttribute('data-d'),10); document.getElementById('cut').value=state.cut; renderAll(); };
+  });
+}
+
+function renderAll(){
+  document.getElementById('cutlab').textContent='11-'+String(state.cut).padStart(2,'0');
+  var q=state.q; var hits=0;
+  if(q){ EVENTS.forEach(function(e){ if(match(e.t+' '+e.n,q)) hits++; }); VIEWS.forEach(function(v){ if(match(v.who+' '+v.q,q)) hits++; }); }
+  document.getElementById('qhit').textContent = q ? (hits+' 条命中') : '';
+  renderChart(); renderChips(); renderEvents(); renderTable(); renderViews(); renderArch();
+}
+
+document.getElementById('cut').oninput=function(){ state.cut=parseInt(this.value,10); renderAll(); };
+document.getElementById('q').oninput=function(){ state.q=this.value.trim(); renderAll(); };
+var timer=null;
+document.getElementById('play').onclick=function(){
+  if(timer){ clearInterval(timer); timer=null; this.textContent='播放'; return; }
+  this.textContent='暂停'; state.cut=1; document.getElementById('cut').value=1; renderAll();
+  timer=setInterval(function(){
+    state.cut++; document.getElementById('cut').value=state.cut; renderAll();
+    if(state.cut>=30){ clearInterval(timer); timer=null; document.getElementById('play').textContent='播放'; }
+  },420);
+};
+document.getElementById('reset').onclick=function(){ state.cut=30; state.sel=null; state.hidden={}; state.q=''; document.getElementById('cut').value=30; document.getElementById('q').value=''; renderAll(); };
+
+renderAll();
+</script>
+</body>
+</html>

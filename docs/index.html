@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 进步 · 时间轴</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="c"></canvas>
+<div class="hd">
+  <div class="date mono" id="date">2026.11.30</div>
+  <div class="lead" id="lead">拖住下方时间轴，回到任何一天</div>
+  <div class="meta" id="meta"></div>
+</div>
+<div class="tr">
+  <div><b id="mCount">6</b> 款有第三方实测　<b id="eCount">21</b> 条事件</div>
+  <div>纵轴＝AA 智能指数 v5.0.1</div>
+  <div>暗段＝该区间无新测量</div>
+</div>
+<div class="rank"><h4>排名 · 截至当前时刻</h4><div id="rows"></div></div>
+<div class="cap" id="cap"></div>
+<div class="axisbar" id="bar"><div class="track"></div><div class="fill" id="fill"></div><div class="knob" id="knob"></div></div>
+<div class="hint">拖拽时间轴 / ← → 逐日 / 空格播放 / 点轨迹或排名看该模型进化史</div>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>

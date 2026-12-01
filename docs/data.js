@@ -1,0 +1,87 @@
+// 数据源：AI 前沿速递 第 1–5 期（2026-11-03 → 11-30）+ 月度《AI 进步汇报表 2026-11》
+// 每个数字都能回溯到一条一手信源；无第三方实测的模型单独成组，不猜测分数。
+window.DATA = {
+  range: ["2026-11-01", "2026-11-30T23:59:59"],
+  now: "2026-11-30",
+  scoreDomain: [40, 68],
+  yLabel: "AA 智能指数 v5.0.1（第三方，C 级来源：benchleader 汇总，非 AA 原站直读）",
+  vendors: {
+    Anthropic: "#C08A5A", OpenAI: "#7FA8A0", Google: "#6D8CC4", "阿里": "#C9A227",
+    "腾讯": "#7A9A6B", "智谱": "#9B85B8", "深度求索": "#8FB6C9", "中国电信": "#B08A9C",
+    "蚂蚁": "#A0B08A", "Sand.ai": "#C0A080", "月之暗面": "#9E9E9E"
+  },
+  models: [
+    { id: "fable-5-2", name: "Claude Fable 5.2", vendor: "Anthropic", date: "2026-11-09", score: 64.8,
+      price: "$8 / $40", cache: "读 $0.20", ctx: "1M（输出上限 128K）", tag: "本月最强", level: "A",
+      src: "https://docs.anthropic.com/en/docs/about-claude/models",
+      events: [
+        ["2026-11-09", "发布", "AA 首测 64.8，当月最高；$8/$40，fast mode $16/$80"],
+        ["2026-11-16", "进入第 2 期速递", "被评为「能力差距被压到 3.8 分」的基准点"],
+        ["2026-11-30", "月末复核", "保持第 1，领先第 2 名 2.6 分"]
+      ] },
+    { id: "gpt-6-2-astra", name: "GPT-6.2 Astra", vendor: "OpenAI", date: "2026-11-17", score: 62.2,
+      price: "$8 / $40", cache: "输入 $0.40", ctx: "1,050,000（输入上限 922K）", tag: "缓存降价", level: "A",
+      src: "https://platform.openai.com/docs/models/gpt-6.2-astra",
+      events: [
+        ["2026-11-17", "发布", "AA 62.2；缓存输入从 $1.00 降到 $0.40"],
+        ["2026-11-25", "产品动作", "开测 Private Inference（小范围 API alpha）；Chat 与 Work 合并计量"],
+        ["2026-11-27", "法律动作", "在加州联邦法院反诉苹果窃取商业机密"]
+      ] },
+    { id: "gemini-4-neon", name: "Gemini 4 Neon", vendor: "Google", date: "2026-11-18", score: 61.0,
+      price: "$3 / $15", cache: "缓存 $0.15", ctx: "1M", tag: "单任务 $6.44", level: "A",
+      src: "https://deepmind.google/models/gemini/",
+      events: [
+        ["2026-11-18", "发布", "AA 61；单任务成本 $6.44（比上代低 17%）"],
+        ["2026-11-30", "月末复核", "第 3 名，与第 1 名差 3.8 分"]
+      ] },
+    { id: "gpt-6-2-sol", name: "GPT-6.2 Sol", vendor: "OpenAI", date: "2026-11-17", score: 57.0,
+      price: "$2 / $10", cache: "—", ctx: "—", tag: "同门低价档", level: "A",
+      src: "https://platform.openai.com/docs/models",
+      events: [["2026-11-17", "发布", "与 Astra 同日，$2/$10，AA 57"]] },
+    { id: "gemini-4-hydrogen", name: "Gemini 4 Hydrogen", vendor: "Google", date: "2026-11-12", score: 54.0,
+      price: "$1.50 / $7.50", cache: "—", ctx: "1M（全窗同价）", tag: "1M 同价", level: "A",
+      src: "https://deepmind.google/models/gemini/",
+      events: [
+        ["2026-11-12", "发布", "AA 51（high）/ 54（xhigh）；1M 全窗同价"],
+        ["2026-11-12", "定价", "$1.50/$7.50，是本月每 token 最便宜的旗舰档"]
+      ] },
+    { id: "qwen4-max", name: "Qwen4-Max", vendor: "阿里", date: "2026-11-16", score: 43.0,
+      price: "未获取", cache: "—", ctx: "1M（输入 991K）", tag: "2.4 万亿参数", level: "C",
+      src: "https://qwen.ai/blog",
+      events: [
+        ["2026-11-16", "发布", "2.4 万亿参数、1M 上下文；AA 43，第 9 名"],
+        ["2026-11-30", "标注", "仅二手信源，月表中整行标黄"]
+      ] }
+  ],
+  unmeasured: [
+    { id: "hy4", name: "腾讯 Hy4", vendor: "腾讯", date: "2026-11-20", note: "770B / 激活 49B，全量开源" },
+    { id: "glm-5-4", name: "GLM-5.4", vendor: "智谱", date: "2026-11-23", note: "28 层共享网络循环两轮" },
+    { id: "ling-3-2", name: "Ling-3.2-air", vendor: "蚂蚁", date: "2026-11-24", note: "1240 亿参数，原生多模态，开源" },
+    { id: "magi-2", name: "MAGI-2", vendor: "Sand.ai", date: "2026-11-25", note: "480B，30 秒 1080P 带音频" },
+    { id: "ds-math-v2", name: "DeepSeekMath-V2", vendor: "深度求索", date: "2026-11-27", note: "685B，Apache 2.0" },
+    { id: "xing-4-1", name: "Xing4.1-Preview", vendor: "中国电信", date: "2026-11-28", note: "285B，8192 张昇腾 910C" }
+  ],
+  events: [
+    ["2026-11-04", "腾讯 Hy4 正式版上线", "首次加入视觉与 computer use"],
+    ["2026-11-09", "Claude Fable 5.2 发布", "AA 64.8，全月最高"],
+    ["2026-11-12", "Gemini 4 Hydrogen 发布", "$1.50/$7.50，1M 全窗同价"],
+    ["2026-11-14", "英伟达 Q3 财报", "营收 1158 亿，同比 +103%"],
+    ["2026-11-16", "Qwen4-Max 发布", "2.4 万亿参数，1M 上下文"],
+    ["2026-11-17", "GPT-6.2 Astra / Sol 发布", "Astra 62.2；缓存输入降到 $0.40"],
+    ["2026-11-18", "Gemini 4 Neon 发布", "AA 61，单任务 $6.44"],
+    ["2026-11-19", "Anthropic 纳斯达克挂牌", "定价 $83，首日开 $111.50"],
+    ["2026-11-20", "腾讯 Hy4 全量开源", "770B，激活 49B，Hy License"],
+    ["2026-11-21", "Lean 社区认证黎曼证明", "「完全确信」，1700 万行"],
+    ["2026-11-23", "智谱 GLM-5.4 发布", "28 层跑两遍，1M 上下文"],
+    ["2026-11-23", "NVDA 单日 +31.48%", "黄仁勋复职，市值 3.98 万亿"],
+    ["2026-11-24", "三款开源同日落地", "Ling-3.2-air / Loop-9B / Bonsai 2.5"],
+    ["2026-11-25", "Sand.ai MAGI-2 发布", "480B，视频 ¥0.5/秒"],
+    ["2026-11-26", "服贸「十五五」规划设 AI 专节", "大模型服务出海首次入文"],
+    ["2026-11-27", "DeepSeekMath-V2 开源", "685B，Apache 2.0，IMO 金牌"],
+    ["2026-11-27", "黎曼机器检查全部跑完", "1737 万行，只依赖三条标准公理"],
+    ["2026-11-27", "短证明同日过验", "压到 11.3 万行，人类第一次有机会读懂"],
+    ["2026-11-28", "中国电信 Xing4.1 开放权重", "285B，8192 张昇腾 910C"],
+    ["2026-11-29", "Axiom 称证出全实域 ERH", "以三篇已发表定理为前提"],
+    ["2026-11-30", "MSCI 纳入生效", "12-01 起被动资金进场"]
+  ]
+};

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>样帧 · 深空轨迹 16:9</title>
+<style>
+ html,body{margin:0;background:#08090B;overflow:hidden}
+ .stage{width:1280px;height:720px;overflow:hidden;position:relative}
+ .frame{width:1600px;height:900px;background:#0A0B0D;position:relative;overflow:hidden;transform:scale(.8);transform-origin:0 0;font-family:"Microsoft YaHei","PingFang SC",sans-serif;color:#EDE9E1}
+ .mono{font-family:Bahnschrift,Consolas,monospace;font-variant-numeric:tabular-nums}
+ .hd{position:absolute;left:96px;top:70px}
+ .date{font-size:80px;line-height:1;font-weight:300;letter-spacing:.02em}
+ .lead{margin-top:18px;font-size:19px}
+ .lead b{font-weight:700}
+ .meta{margin-top:10px;font-size:12.5px;color:#8B8F87}
+ .tr{position:absolute;right:96px;top:80px;text-align:right;font-size:12px;color:#8B8F87;line-height:1.9}
+ .tr b{color:#D2CEC4;font-weight:600}
+ svg{position:absolute;left:0;top:0}
+ .cap{position:absolute;left:96px;bottom:64px;right:96px;border-top:1px solid #23262B;padding-top:18px;font-size:16px;color:#B9B4A9}
+ .cap b{color:#EDE9E1;font-weight:600}
+ .cap .d{color:#C08A5A;margin-right:14px}
+ .foot{position:absolute;right:96px;bottom:22px;font-size:10.5px;color:#54585E;letter-spacing:.04em}
+</style></head><body>
+<div class="stage"><div class="frame">
+<div class="hd"><div class="date mono">2026.11.30</div>
+  <div class="lead">第 1 名 · <b>Claude Fable 5.2</b>　Anthropic</div>
+  <div class="meta mono">AA 智能指数 v5.0.1　64.8 分　领先第 2 名 2.6 分</div></div>
+<div class="tr"><div><b>11</b> 款模型　<b>27</b> 条事件</div><div><b>6</b> 款有第三方实测</div><div>暗段＝该区间无新测量</div></div>
+<svg id="s" width="1600" height="900" viewBox="0 0 1600 900"></svg>
+<div class="cap"><span class="d mono">11-27</span><b>黎曼猜想的机器检查全部跑完</b>　1737 万行代码，五个主定理只依赖三条标准公理；同一天短证明过验，压到 11.3 万行。</div>
+<div class="foot mono">数据截至 2026-11-30 · 全部条目可回溯至《AI 前沿速递》与一手信源</div>
+</div></div>
+<script>
+const S = [
+ {n:"Claude Fable 5.2", o:"Anthropic", s:64.8, d:"2026-11-09", c:"#C08A5A", w:1.0},
+ {n:"GPT-6.2 Astra",    o:"OpenAI",    s:62.2, d:"2026-11-17", c:"#7FA8A0", w:.95},
+ {n:"Gemini 4 Neon",    o:"Google",    s:61.0, d:"2026-11-18", c:"#6D8CC4", w:.9},
+ {n:"Gemini 4 Hydrogen",o:"Google",    s:54.0, d:"2026-11-12", c:"#7A9A6B", w:.66},
+ {n:"Qwen4-Max",        o:"阿里",       s:43.0, d:"2026-11-16", c:"#C9A227", w:.55}
+];
+const X0=96,X1=1504,Y0=238,Y1=702,SMIN=40,SMAX=68;
+const t0=new Date("2026-11-01").getTime(), t1=new Date("2026-12-01").getTime();
+const px=d=>X0+(new Date(d).getTime()-t0)/(t1-t0)*(X1-X0);
+const py=s=>Y1-(s-SMIN)/(SMAX-SMIN)*(Y1-Y0);
+const HX=X1-70;
+let o="";
+let seed=7; const rnd=()=>((seed=seed*16807%2147483647)/2147483647);
+for(let i=0;i<120;i++){const x=rnd()*1600,y=rnd()*900,r=rnd()*1.2+.2,op=.04+rnd()*.13;
+  o+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+r.toFixed(2)+'" fill="#B9C2D0" opacity="'+op.toFixed(3)+'"/>';}
+[66,62,58,54,50,43].forEach(v=>{const y=py(v).toFixed(1);
+  o+='<line x1="'+X0+'" y1="'+y+'" x2="'+X1+'" y2="'+y+'" stroke="#15181C" stroke-width="1"/>';
+  o+='<text x="'+(X0-14)+'" y="'+(+y+3.5)+'" fill="#3D4147" font-size="10" font-family="Consolas,monospace" text-anchor="end">'+v+'</text>';});
+S.forEach(m=>{
+  const y=py(m.s), xs=px(m.d), N=30;
+  for(let i=0;i<N;i++){
+    const a=i/N, b=(i+1)/N;
+    const xa=xs+(HX-xs)*a, xb=xs+(HX-xs)*b+1;
+    const op=(0.14+0.8*Math.pow(a,0.75))*m.w;
+    const wd=(1.8+10.5*Math.pow(a,0.7))*m.w;
+    o+='<line x1="'+xa.toFixed(1)+'" y1="'+y.toFixed(1)+'" x2="'+xb.toFixed(1)+'" y2="'+y.toFixed(1)+'" stroke="'+m.c+'" stroke-width="'+wd.toFixed(2)+'" stroke-linecap="round" opacity="'+(op*0.7).toFixed(3)+'" filter="url(#bl)"/>';
+    o+='<line x1="'+xa.toFixed(1)+'" y1="'+y.toFixed(1)+'" x2="'+xb.toFixed(1)+'" y2="'+y.toFixed(1)+'" stroke="'+m.c+'" stroke-width="'+(wd*0.34).toFixed(2)+'" stroke-linecap="round" opacity="'+op.toFixed(3)+'"/>';
+  }
+  o+='<circle cx="'+HX+'" cy="'+y.toFixed(1)+'" r="46" fill="'+m.c+'" opacity="'+(0.13*m.w)+'" filter="url(#bl2)"/>';
+  o+='<circle cx="'+HX+'" cy="'+y.toFixed(1)+'" r="19" fill="'+m.c+'" opacity="'+(0.4*m.w)+'" filter="url(#bl2)"/>';
+  o+='<circle cx="'+HX+'" cy="'+y.toFixed(1)+'" r="5" fill="#FFFDF7" opacity="'+(0.6+0.38*m.w)+'"/>';
+});
+// 标签自动避让（自上而下）
+const ys=S.map(m=>py(m.s)).slice().sort((a,b)=>a-b);
+const ly=ys.slice(); for(let i=1;i<ly.length;i++){ if(ly[i]-ly[i-1]<32) ly[i]=ly[i-1]+32; }
+const order=S.map((m,i)=>i).sort((a,b)=>py(S[a].s)-py(S[b].s));
+S.forEach((m,i)=>{ const y=py(m.s), ty=ly[order.indexOf(i)];
+  if(Math.abs(ty-y)>2) o+='<line x1="'+(HX+8)+'" y1="'+y.toFixed(1)+'" x2="'+(HX+18)+'" y2="'+ty.toFixed(1)+'" stroke="#3A3E44" stroke-width="1"/>';
+  o+='<text x="'+(HX+24)+'" y="'+(ty-5).toFixed(1)+'" fill="#EDE9E1" font-size="13.5" font-weight="600" font-family="Microsoft YaHei, PingFang SC">'+m.n+'</text>';
+  o+='<text x="'+(HX+24)+'" y="'+(ty+13).toFixed(1)+'" fill="#7F858C" font-size="11" font-family="Consolas,monospace">'+m.s.toFixed(1)+'</text>';
+});
+document.getElementById("s").innerHTML='<defs><filter id="bl" x="-20%" y="-900%" width="140%" height="1900%"><feGaussianBlur stdDeviation="4.5"/></filter><filter id="bl2" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="11"/></filter></defs>'+o;
+</script></body></html>

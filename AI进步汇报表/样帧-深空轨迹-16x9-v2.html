@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>样帧 · 深空轨迹 16:9</title>
+<style>
+ html,body{margin:0;background:#08090B;overflow:hidden}
+ .stage{width:1280px;height:720px;overflow:hidden;position:relative}
+ .frame{width:1600px;height:900px;background:#0A0B0D;position:relative;overflow:hidden;color:#EDE9E1;
+   transform:scale(.8);transform-origin:0 0;font-family:"Microsoft YaHei","PingFang SC",sans-serif}
+ .mono{font-family:Bahnschrift,Consolas,monospace;font-variant-numeric:tabular-nums}
+ .hd{position:absolute;left:96px;top:74px}
+ .date{font-size:78px;line-height:1;font-weight:300;letter-spacing:.03em}
+ .lead{margin-top:16px;font-size:19px}
+ .lead b{font-weight:700}
+ .meta{margin-top:9px;font-size:12.5px;color:#8B8F87}
+ .tr{position:absolute;right:96px;top:84px;text-align:right;font-size:12px;color:#8B8F87;line-height:1.9}
+ .tr b{color:#D2CEC4;font-weight:600}
+ svg{position:absolute;left:0;top:0}
+ .cap{position:absolute;left:96px;bottom:66px;right:96px;border-top:1px solid #23262B;padding-top:14px;font-size:15px;color:#BDB9AF}
+ .cap b{color:#EDE9E1;font-weight:600}
+ .cap .d{color:#C08A5A;margin-right:14px;font-family:Bahnschrift,Consolas,monospace}
+ .foot{position:absolute;right:96px;bottom:22px;font-size:10.5px;color:#54585E;letter-spacing:.06em}
+</style></head><body>
+<div class="stage"><div class="frame">
+ <svg width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+   <filter id="b12" x="-60%" y="-600%" width="220%" height="1300%"><feGaussianBlur stdDeviation="10"/></filter>
+   <filter id="b4" x="-60%" y="-600%" width="220%" height="1300%"><feGaussianBlur stdDeviation="3"/></filter>
+   <linearGradient id="t-ochre" gradientUnits="userSpaceOnUse" x1="454" y1="0" x2="1396" y2="0"><stop offset="0" stop-color="#C08A5A" stop-opacity="0"/><stop offset=".45" stop-color="#D99A62" stop-opacity=".6"/><stop offset="1" stop-color="#F0C08A" stop-opacity=".95"/></linearGradient>
+   <linearGradient id="t-cel" gradientUnits="userSpaceOnUse" x1="813" y1="0" x2="1396" y2="0"><stop offset="0" stop-color="#7FA8A0" stop-opacity="0"/><stop offset=".45" stop-color="#8FC0B6" stop-opacity=".55"/><stop offset="1" stop-color="#BFE2DA" stop-opacity=".9"/></linearGradient>
+   <linearGradient id="t-ind" gradientUnits="userSpaceOnUse" x1="858" y1="0" x2="1396" y2="0"><stop offset="0" stop-color="#6D8CC4" stop-opacity="0"/><stop offset=".45" stop-color="#7E9DD6" stop-opacity=".5"/><stop offset="1" stop-color="#B3C8EC" stop-opacity=".85"/></linearGradient>
+   <linearGradient id="t-mos" gradientUnits="userSpaceOnUse" x1="589" y1="0" x2="1396" y2="0"><stop offset="0" stop-color="#7A9A6B" stop-opacity="0"/><stop offset=".45" stop-color="#8AAE7A" stop-opacity=".45"/><stop offset="1" stop-color="#AEC9A0" stop-opacity=".72"/></linearGradient>
+   <linearGradient id="t-bra" gradientUnits="userSpaceOnUse" x1="768" y1="0" x2="1396" y2="0"><stop offset="0" stop-color="#C9A227" stop-opacity="0"/><stop offset=".45" stop-color="#D3B03C" stop-opacity=".38"/><stop offset="1" stop-color="#E3C86A" stop-opacity=".5"/></linearGradient>
+   <radialGradient id="g-ochre"><stop offset="0" stop-color="#FFFAF2"/><stop offset=".16" stop-color="#F5C795"/><stop offset=".42" stop-color="#C08A5A" stop-opacity=".42"/><stop offset="1" stop-color="#C08A5A" stop-opacity="0"/></radialGradient>
+   <radialGradient id="g-cel"><stop offset="0" stop-color="#FBFFFE"/><stop offset=".16" stop-color="#C6EAE2"/><stop offset=".42" stop-color="#7FA8A0" stop-opacity=".4"/><stop offset="1" stop-color="#7FA8A0" stop-opacity="0"/></radialGradient>
+   <radialGradient id="g-ind"><stop offset="0" stop-color="#FAFCFF"/><stop offset=".16" stop-color="#C3D6F4"/><stop offset=".42" stop-color="#6D8CC4" stop-opacity=".38"/><stop offset="1" stop-color="#6D8CC4" stop-opacity="0"/></radialGradient>
+   <radialGradient id="g-mos"><stop offset="0" stop-color="#FBFFF8"/><stop offset=".16" stop-color="#C9DDBE"/><stop offset=".42" stop-color="#7A9A6B" stop-opacity=".32"/><stop offset="1" stop-color="#7A9A6B" stop-opacity="0"/></radialGradient>
+   <radialGradient id="g-bra"><stop offset="0" stop-color="#FFFCEF"/><stop offset=".16" stop-color="#EBD98F"/><stop offset=".42" stop-color="#C9A227" stop-opacity=".28"/><stop offset="1" stop-color="#C9A227" stop-opacity="0"/></radialGradient>
+   <linearGradient id="hot-o" gradientUnits="userSpaceOnUse" x1="1216" y1="0" x2="1396" y2="0"><stop offset="0" stop-color="#C08A5A" stop-opacity="0"/><stop offset=".6" stop-color="#C08A5A" stop-opacity=".55"/><stop offset="1" stop-color="#FFF6E8" stop-opacity=".95"/></linearGradient><linearGradient id="hot-c" gradientUnits="userSpaceOnUse" x1="1216" y1="0" x2="1396" y2="0"><stop offset="0" stop-color="#7FA8A0" stop-opacity="0"/><stop offset=".6" stop-color="#7FA8A0" stop-opacity=".55"/><stop offset="1" stop-color="#FFF6E8" stop-opacity=".95"/></linearGradient><linearGradient id="hot-i" gradientUnits="userSpaceOnUse" x1="1216" y1="0" x2="1396" y2="0"><stop offset="0" stop-color="#6D8CC4" stop-opacity="0"/><stop offset=".6" stop-color="#6D8CC4" stop-opacity=".55"/><stop offset="1" stop-color="#FFF6E8" stop-opacity=".95"/></linearGradient><linearGradient id="hot-m" gradientUnits="userSpaceOnUse" x1="1216" y1="0" x2="1396" y2="0"><stop offset="0" stop-color="#7A9A6B" stop-opacity="0"/><stop offset=".6" stop-color="#7A9A6B" stop-opacity=".55"/><stop offset="1" stop-color="#FFF6E8" stop-opacity=".95"/></linearGradient><linearGradient id="hot-b" gradientUnits="userSpaceOnUse" x1="1216" y1="0" x2="1396" y2="0"><stop offset="0" stop-color="#C9A227" stop-opacity="0"/><stop offset=".6" stop-color="#C9A227" stop-opacity=".55"/><stop offset="1" stop-color="#FFF6E8" stop-opacity=".95"/></linearGradient>
+  </defs>
+
+  <g stroke="#191C21" stroke-width="1">
+   <line x1="96" y1="250" x2="1396" y2="250"/><line x1="96" y1="352" x2="1396" y2="352"/>
+   <line x1="96" y1="454" x2="1396" y2="454"/><line x1="96" y1="556" x2="1396" y2="556"/>
+   <line x1="96" y1="658" x2="1396" y2="658"/>
+  </g>
+  <g font-size="10" fill="#3D4147" font-family="Consolas,monospace" text-anchor="end">
+   <text x="86" y="246">66</text><text x="86" y="348">62</text><text x="86" y="450">58</text>
+   <text x="86" y="552">54</text><text x="86" y="654">50</text>
+  </g>
+  <g stroke="#16191D" stroke-width="1">
+   <line x1="96" y1="702" x2="96" y2="716"/><line x1="378" y1="702" x2="378" y2="716"/>
+   <line x1="660" y1="702" x2="660" y2="716"/><line x1="942" y1="702" x2="942" y2="716"/>
+   <line x1="1224" y1="702" x2="1224" y2="716"/><line x1="1396" y1="702" x2="1396" y2="716"/>
+  </g>
+  <g font-size="10" fill="#42464C" font-family="Consolas,monospace">
+   <text x="96" y="740">11.01</text><text x="378" y="740">11.08</text><text x="660" y="740">11.15</text>
+   <text x="942" y="740">11.22</text><text x="1224" y="740">11.29</text><text x="1396" y="740" text-anchor="end">11.30</text>
+  </g>
+  <line x1="1396" y1="238" x2="1396" y2="716" stroke="#20242A" stroke-width="1" stroke-dasharray="2 6"/>
+
+  <!-- Fable 5.2 64.8 -->
+  <line x1="454" y1="276" x2="1396" y2="276" stroke="url(#t-ochre)" stroke-width="18" filter="url(#b12)" opacity=".62"/>
+  <line x1="454" y1="276" x2="1396" y2="276" stroke="url(#t-ochre)" stroke-width="9" filter="url(#b4)"/>
+  <line x1="454" y1="276" x2="1396" y2="276" stroke="url(#t-ochre)" stroke-width="2.6"/>
+  <line x1="1216" y1="276" x2="1396" y2="276" stroke="url(#hot-o)" stroke-width="5" filter="url(#b4)"/>
+  <circle cx="1396" cy="276" r="36" fill="url(#g-ochre)"/><circle cx="1396" cy="276" r="3.6" fill="#FFF6E8"/>
+  <text x="1444" y="270" font-size="13" fill="#EDE9E1" font-weight="600">Claude Fable 5.2</text>
+  <text x="1444" y="288" font-size="11" fill="#C08A5A" font-family="Consolas,monospace">64.8</text>
+  <text x="454" y="262" font-size="10" fill="#8A6A48" font-family="Consolas,monospace">11.09 发布</text>
+
+  <!-- Astra 62.2 -->
+  <line x1="813" y1="328" x2="1396" y2="328" stroke="url(#t-cel)" stroke-width="16" filter="url(#b12)" opacity=".58"/>
+  <line x1="813" y1="328" x2="1396" y2="328" stroke="url(#t-cel)" stroke-width="7.5" filter="url(#b4)"/>
+  <line x1="813" y1="328" x2="1396" y2="328" stroke="url(#t-cel)" stroke-width="2.4"/>
+  <line x1="1216" y1="328" x2="1396" y2="328" stroke="url(#hot-c)" stroke-width="4.6" filter="url(#b4)"/>
+  <circle cx="1396" cy="328" r="28" fill="url(#g-cel)"/><circle cx="1396" cy="328" r="3.2" fill="#FBFFFE"/>
+  <text x="1444" y="316" font-size="12" fill="#D5D2C9">GPT-6.2 Astra</text>
+  <text x="1444" y="332" font-size="10.5" fill="#7FA8A0" font-family="Consolas,monospace">62.2</text>
+
+  <!-- Neon 61.0 -->
+  <line x1="858" y1="354" x2="1396" y2="354" stroke="url(#t-ind)" stroke-width="14" filter="url(#b12)" opacity=".52"/>
+  <line x1="858" y1="354" x2="1396" y2="354" stroke="url(#t-ind)" stroke-width="7" filter="url(#b4)"/>
+  <line x1="858" y1="354" x2="1396" y2="354" stroke="url(#t-ind)" stroke-width="2.2"/>
+  <line x1="1216" y1="354" x2="1396" y2="354" stroke="url(#hot-i)" stroke-width="4.4" filter="url(#b4)"/>
+  <circle cx="1396" cy="354" r="24" fill="url(#g-ind)"/><circle cx="1396" cy="354" r="2.8" fill="#FAFCFF"/>
+  <text x="1444" y="368" font-size="12" fill="#D5D2C9">Gemini 4 Neon</text>
+  <text x="1444" y="384" font-size="10.5" fill="#6D8CC4" font-family="Consolas,monospace">61.0</text>
+
+  <!-- Hydrogen 54 -->
+  <line x1="589" y1="558" x2="1396" y2="558" stroke="url(#t-mos)" stroke-width="14" filter="url(#b12)" opacity=".42"/>
+  <line x1="589" y1="558" x2="1396" y2="558" stroke="url(#t-mos)" stroke-width="6.5" filter="url(#b4)"/>
+  <line x1="589" y1="558" x2="1396" y2="558" stroke="url(#t-mos)" stroke-width="2"/>
+  <line x1="1216" y1="558" x2="1396" y2="558" stroke="url(#hot-m)" stroke-width="4" filter="url(#b4)"/>
+  <circle cx="1396" cy="558" r="20" fill="url(#g-mos)"/><circle cx="1396" cy="558" r="2.6" fill="#FBFFF8"/>
+  <text x="1444" y="552" font-size="11.5" fill="#B8B5AC">Gemini 4 Hydrogen</text>
+  <text x="1444" y="568" font-size="10" fill="#7E9A72" font-family="Consolas,monospace">54.0</text>
+
+  <!-- Qwen4-Max 43 -->
+  <line x1="768" y1="700" x2="1396" y2="700" stroke="url(#t-bra)" stroke-width="12" filter="url(#b12)" opacity=".34"/>
+  <line x1="768" y1="700" x2="1396" y2="700" stroke="url(#t-bra)" stroke-width="5.5" filter="url(#b4)"/>
+  <line x1="1216" y1="700" x2="1396" y2="700" stroke="url(#hot-b)" stroke-width="3.6" filter="url(#b4)"/>
+  <circle cx="1396" cy="700" r="16" fill="url(#g-bra)"/><circle cx="1396" cy="700" r="2.3" fill="#FFFCEF"/>
+  <text x="1444" y="694" font-size="10.5" fill="#86837A">Qwen4-Max</text>
+  <text x="1444" y="710" font-size="9.5" fill="#6E6B62" font-family="Consolas,monospace">43.0 · 14 天无新测量</text>
+
+  <!-- 事件火花 -->
+  <circle cx="454" cy="276" r="4.2" fill="#EDE9E1" opacity=".6"/><circle cx="454" cy="276" r="14" fill="#C08A5A" opacity=".16"/>
+  <circle cx="1160" cy="276" r="3.8" fill="#EDE9E1" opacity=".38"/>
+  <circle cx="1000" cy="700" r="3.4" fill="#C9A227" opacity=".4"/>
+ </svg>
+
+ <div class="hd">
+  <div class="date mono">2026.11.30</div>
+  <div class="lead"><b>第 1 名 · Claude Fable 5.2</b>　Anthropic</div>
+  <div class="meta mono">AA 智能指数 v5.0.1　64.8 分　领先第 2 名 2.6 分</div>
+ </div>
+ <div class="tr">
+  <div><b>11</b> 款模型　<b>27</b> 条事件</div>
+  <div><b>6</b> 款有第三方实测　口径 AA v5.0.1</div>
+  <div>暗段＝该区间无新测量</div>
+ </div>
+ <div class="cap"><span class="d">11-27</span><b>黎曼猜想的机器检查全部跑完</b>　1737 万行代码，五个主定理只依赖三条标准公理；同一天短证明过验，压到 11.3 万行。</div>
+ <div class="foot">数据截止 2026-11-30　·　全部条目可回溯至《AI 前沿速递》与一手信源</div>
+</div></div>
+</body></html>

@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>AI 进步 · 2026 年 11 月 · 时间轴样张</title>
+<style>
+  :root{
+    --paper:#E7E8E3; --ink:#17211F; --ink2:#59635E; --ink3:#8A9188;
+    --rule:#C3C7BD; --wash:#F1F1EC; --accent:#A2661D; --accent-wash:#EFE4D2;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Microsoft YaHei","PingFang SC","Segoe UI",sans-serif;
+    font-size:14.5px;line-height:1.66;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1360px;margin:0 auto;padding:44px 56px 64px}
+  .mono{font-family:Consolas,"Cascadia Mono",monospace;font-variant-numeric:tabular-nums}
+
+  header{display:flex;gap:40px;align-items:flex-end;border-bottom:2px solid var(--ink);padding-bottom:18px}
+  h1{margin:0;font-size:42px;line-height:1.06;letter-spacing:-.02em;font-weight:700}
+  h1 small{display:block;font-size:15px;font-weight:400;color:var(--ink2);letter-spacing:0;margin-top:10px}
+  .lede{margin-left:auto;max-width:430px;font-size:13.5px;color:var(--ink2);border-left:1px solid var(--rule);padding-left:18px}
+  .lede b{color:var(--ink);font-weight:600}
+
+  .thesis{display:flex;gap:28px;margin:26px 0 6px;align-items:baseline}
+  .thesis .k{font-size:11.5px;color:var(--ink3);letter-spacing:.06em;white-space:nowrap}
+  .thesis p{margin:0;font-size:17px;line-height:1.6}
+  .thesis p em{font-style:normal;background:linear-gradient(transparent 62%,var(--accent-wash) 62%);padding:0 2px}
+
+  .grid{margin-top:26px;border-top:2px solid var(--ink)}
+  .wk{display:grid;grid-template-columns:134px repeat(5,1fr);border-bottom:1px solid var(--rule)}
+  .wk .head{font-size:12px;color:var(--ink2);padding:8px 0;border-right:1px solid var(--rule);text-align:center}
+  .wk .head:first-child{text-align:left}
+  .wk .head span{display:block;font-size:10.5px;color:var(--ink3)}
+  .lane{display:grid;grid-template-columns:134px repeat(5,1fr);border-bottom:1px solid var(--rule)}
+  .lane>.tag{padding:14px 14px 14px 0;font-size:12.5px;color:var(--ink2);border-right:1px solid var(--rule);line-height:1.45;text-wrap:balance}
+  .lane>.tag i{display:block;font-style:normal;font-size:10.5px;color:var(--ink3);margin-top:2px}
+  .cell{padding:11px 12px 13px 12px;border-right:1px solid var(--rule);min-height:96px}
+  .cell:last-child{border-right:0}
+  .ev{margin:0 0 9px}
+  .ev:last-child{margin-bottom:0}
+  .ev .d{font-size:10.5px;color:var(--ink3);letter-spacing:.02em}
+  .ev .t{font-size:13px;line-height:1.45;display:block}
+  .ev.big{padding-left:8px;border-left:3px solid var(--accent)}
+  .ev.big .t{font-weight:600}
+  .ev .n{font-size:11px;color:var(--ink2);display:block}
+
+  .rule-note{margin-top:10px;font-size:11.5px;color:var(--ink3)}
+
+  .story{margin-top:44px}
+  .story h2{font-size:15px;margin:0 0 4px;font-weight:600}
+  .story .sub{font-size:12px;color:var(--ink2);margin:0 0 16px}
+  .frames{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+  .frame{background:var(--wash);border:1px solid var(--rule);padding:14px 14px 16px;display:flex;flex-direction:column;gap:6px;min-height:196px}
+  .frame .no{font-size:10px;color:var(--ink3);display:flex;justify-content:space-between}
+  .frame .no b{color:var(--accent);font-weight:600}
+  .frame h3{margin:0;font-size:14.5px;line-height:1.4}
+  .frame p{margin:0;font-size:12px;line-height:1.55;color:var(--ink2)}
+  .frame .num{margin-top:auto;font-size:19px;letter-spacing:-.01em}
+  .frame .src{font-size:10px;color:var(--ink3)}
+
+  .plan{margin-top:44px;border-top:2px solid var(--ink);padding-top:16px;display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:34px}
+  .plan h4{margin:0 0 6px;font-size:12px;color:var(--accent);font-weight:600}
+  .plan p{margin:0;font-size:12.5px;color:var(--ink2)}
+  .plan ul{margin:0;padding-left:16px;font-size:12.5px;color:var(--ink2)}
+  .plan li{margin-bottom:4px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>AI 进步 · 2026 年 11 月
+    <small>时间轴视图（样张）· 本期覆盖 11-03 → 11-30 · 全部条目可回溯到《AI 前沿速递》某一期与一条信源</small>
+  </h1>
+  <div class="lede">
+    竖着看是「这个月发生了什么」，横着看是「同一周全行业在同时做什么」。<br>
+    <b>时间是不可省略的第一坐标</b>——月度表把它压成了一列，所以看起来像清单。
+  </div>
+</header>
+
+<div class="thesis">
+  <div class="k">本月主线</div>
+  <p>这个月真正的变化不是「谁更强」，而是三件事同时发生：<em>能力差距被压到 3.8 分</em>、<em>开源权重过半</em>、<em>数学第一次被机器审计完</em>。价格没跟着收敛——这是所有采购决策的隐藏变量。</p>
+</div>
+
+<div class="grid">
+  <div class="wk">
+    <div class="head">周</div>
+    <div class="head">11/01 – 11/07<span>W1</span></div>
+    <div class="head">11/08 – 11/14<span>W2</span></div>
+    <div class="head">11/15 – 11/21<span>W3</span></div>
+    <div class="head">11/22 – 11/28<span>W4</span></div>
+    <div class="head">11/29 – 11/30<span>W5</span></div>
+  </div>
+
+  <div class="lane">
+    <div class="tag">模型发布<i>首发·升级·开源</i></div>
+    <div class="cell">
+      <div class="ev"><span class="d mono">11-04</span><span class="t">腾讯 Hy4 正式版上线</span><span class="n">首次加入视觉与 computer use</span></div>
+    </div>
+    <div class="cell">
+      <div class="ev big"><span class="d mono">11-09</span><span class="t">Claude Fable 5.2 / Mythos 5.2</span><span class="n">AA 64.8，全月最高；$8/$40</span></div>
+      <div class="ev"><span class="d mono">11-12</span><span class="t">Gemini 4 Hydrogen</span><span class="n">$1.50/$7.50，1M 全窗同价</span></div>
+    </div>
+    <div class="cell">
+      <div class="ev"><span class="d mono">11-16</span><span class="t">阿里 Qwen4-Max</span><span class="n">2.4 万亿参数，1M 上下文</span></div>
+      <div class="ev big"><span class="d mono">11-17</span><span class="t">GPT-6.2 Astra / Sol</span><span class="n">AA 62.2；缓存输入降到 $0.40</span></div>
+      <div class="ev"><span class="d mono">11-18</span><span class="t">Gemini 4 Neon</span><span class="n">AA 61，单任务 $6.44（−17%）</span></div>
+      <div class="ev"><span class="d mono">11-20</span><span class="t">腾讯 Hy4 全量开源 770B</span><span class="n">激活 49B，Hy License</span></div>
+    </div>
+    <div class="cell">
+      <div class="ev"><span class="d mono">11-23</span><span class="t">智谱 GLM-5.4</span><span class="n">28 层跑两遍，1M</span></div>
+      <div class="ev"><span class="d mono">11-24</span><span class="t">三款开源同日落地</span><span class="n">Ling-3.2-air / Loop-9B / Bonsai 2.5</span></div>
+      <div class="ev"><span class="d mono">11-25</span><span class="t">Sand.ai MAGI-2</span><span class="n">480B，视频 ¥0.5/秒</span></div>
+      <div class="ev big"><span class="d mono">11-27</span><span class="t">DeepSeekMath-V2 开源</span><span class="n">685B，Apache 2.0，IMO 金牌级</span></div>
+      <div class="ev"><span class="d mono">11-28</span><span class="t">中国电信 Xing4.1</span><span class="n">285B，8192 张昇腾训练</span></div>
+    </div>
+    <div class="cell">
+      <div class="ev"><span class="d mono">11-29</span><span class="t">Qwen-Audio-Jev</span><span class="n">音频判别式，MIT</span></div>
+    </div>
+  </div>
+
+  <div class="lane">
+    <div class="tag">资本与算力<i>定价·波动·供给</i></div>
+    <div class="cell"></div>
+    <div class="cell">
+      <div class="ev"><span class="d mono">11-14</span><span class="t">英伟达 Q3 财报</span><span class="n">营收 1158 亿，同比 +103%</span></div>
+    </div>
+    <div class="cell">
+      <div class="ev big"><span class="d mono">11-19</span><span class="t">Anthropic 纳斯达克挂牌</span><span class="n">定价 $83，募资约 935 亿</span></div>
+      <div class="ev"><span class="d mono">11-20</span><span class="t">纳指 −5.28%，年内转负</span><span class="n">芯片板块 2001 年以来最差一周</span></div>
+    </div>
+    <div class="cell">
+      <div class="ev big"><span class="d mono">11-23</span><span class="t">NVDA 单日 +31.48%</span><span class="n">黄仁勋复职，市值 3.98 万亿</span></div>
+      <div class="ev"><span class="d mono">11-24</span><span class="t">ANT 跌破发行价</span><span class="n">四个交易日抹去缓冲</span></div>
+      <div class="ev"><span class="d mono">11-27</span><span class="t">ANT 回 91.88</span><span class="n">+10.98%，重回发行价上方</span></div>
+    </div>
+    <div class="cell">
+      <div class="ev"><span class="d mono">11-30</span><span class="t">MSCI 纳入生效</span><span class="n">12-01 起被动资金进</span></div>
+    </div>
+  </div>
+
+  <div class="lane">
+    <div class="tag">政策与治理<i>规则·出口·标准</i></div>
+    <div class="cell"></div>
+    <div class="cell">
+      <div class="ev"><span class="d mono">11-11</span><span class="t">北京具身智能行动方案</span><span class="n">2026–2028，考核企业数与场景</span></div>
+    </div>
+    <div class="cell">
+      <div class="ev"><span class="d mono">11-20</span><span class="t">美批准向中国售 58 万块芯片</span><span class="n">中方未给进口许可，仍卡住</span></div>
+    </div>
+    <div class="cell">
+      <div class="ev"><span class="d mono">11-22</span><span class="t">OpenRouter 下架 3 家供应商</span><span class="n">125 个端点失去零数据保留资格</span></div>
+      <div class="ev"><span class="d mono">11-26</span><span class="t">服贸「十五五」规划设 AI 专节</span><span class="n">大模型服务出海首次入文</span></div>
+    </div>
+    <div class="cell">
+      <div class="ev"><span class="d mono">11-27</span><span class="t">智能体身份标识入规</span><span class="n">十一部门，2027-03-01 施行</span></div>
+    </div>
+  </div>
+
+  <div class="lane">
+    <div class="tag">研究与能力<i>可验证的进步</i></div>
+    <div class="cell"></div>
+    <div class="cell"></div>
+    <div class="cell">
+      <div class="ev big"><span class="d mono">11-21</span><span class="t">Lean 社区认证黎曼证明</span><span class="n">「完全确信」，1700 万行</span></div>
+    </div>
+    <div class="cell">
+      <div class="ev big"><span class="d mono">11-27</span><span class="t">全部检查跑完</span><span class="n">两独立内核 + lean4lean 全通过</span></div>
+      <div class="ev"><span class="d mono">11-27</span><span class="t">短证明同日过验</span><span class="n">紧凑版 11.3 万行</span></div>
+    </div>
+    <div class="cell">
+      <div class="ev"><span class="d mono">11-29</span><span class="t">Axiom 称证出全实域 ERH</span><span class="n">以三篇已发表定理为前提</span></div>
+    </div>
+  </div>
+</div>
+<div class="rule-note">深色竖条 + 赭色 = 本月大事（可单独成帧）。灰色小字是「一个能写进字幕的数字」；每条都能点回某期速递的一手链接。</div>
+
+<div class="story">
+  <h2>同一批数据直接切成分镜：10 帧，每帧一个数字</h2>
+  <p class="sub">视频的难点不是素材，是「一帧只说一件事」。时间轴里的每条事件按此格式就已经是脚本，不必二次改写。</p>
+  <div class="frames">
+    <div class="frame"><div class="no"><span>F01</span><b></b></div><h3>能力差距被压到 3.8 分</h3><p>三家旗舰同月发布，第三方指数挤在一起。</p><div class="num mono">64.8 / 62.2 / 61</div><div class="src">AA v5.0.1 · 11-30</div></div>
+    <div class="frame"><div class="no"><span>F02</span><b></b></div><h3>但价格差了 2.7 倍</h3><p>Fable 与 Astra 同价，Neon 只有三分之一。</p><div class="num mono">$8 / $8 / $3</div><div class="src">官方价目</div></div>
+    <div class="frame"><div class="no"><span>F03</span><b></b></div><h3>1M 上下文成了标配</h3><p>一个月内 7 款旗舰把窗口拉到百万级。</p><div class="num mono">1M × 7</div><div class="src">各家官方页</div></div>
+    <div class="frame"><div class="no"><span>F04</span><b></b></div><h3>Astra 把缓存价砍到五分之二</h3><p>长 prompt 复用的成本结构被改写。</p><div class="num mono">$1.00 → $0.40</div><div class="src">openai.com</div></div>
+    <div class="frame"><div class="no"><span>F05</span><b></b></div><h3>开源权重第一次过半</h3><p>19 款里 10 款放权重，最大 770B。</p><div class="num mono">10 / 19</div><div class="src">HF / ModelScope</div></div>
+    <div class="frame"><div class="no"><span>F06</span><b></b></div><h3>Anthropic 被公开市场定价</h3><p>首日高于发行价，四个交易日后破发。</p><div class="num mono">$83 → $77.93</div><div class="src">reuters.com</div></div>
+    <div class="frame"><div class="no"><span>F07</span><b></b></div><h3>一天之内叙事反转</h3><p>CEO 复职，单日涨幅 2003 年以来最大。</p><div class="num mono">+31.48%</div><div class="src">reuters.com</div></div>
+    <div class="frame"><div class="no"><span>F08</span><b></b></div><h3>数学第一次被机器审计完</h3><p>1737 万行，只依赖三条标准公理。</p><div class="num mono">17,374,215</div><div class="src">math.mit.edu</div></div>
+    <div class="frame"><div class="no"><span>F09</span><b></b></div><h3>同一天，证明被压缩 150 倍</h3><p>可读版出现，人类第一次有机会读懂。</p><div class="num mono">1737 万 → 11.3 万行</div><div class="src">math.mit.edu</div></div>
+    <div class="frame"><div class="no"><span>F10</span><b></b></div><h3>视频生成进入按秒报价</h3><p>480B 模型把单价打到对手的十分之一。</p><div class="num mono">¥0.5 / 秒</div><div class="src">sina.com.cn</div></div>
+  </div>
+</div>
+
+<div class="plan">
+  <div>
+    <h4>这套东西怎么长成「AI 进步之路」</h4>
+    <p>每月只往同一张时间轴追加事件，不重写历史。12 月的轴接在 11 月右边，条形图变成一条长卷；年底 12 期拼起来就是一条连续的可验证曲线——视频只是把这条轴逐帧播出来。</p>
+  </div>
+  <div>
+    <h4>表还留不留</h4>
+    <ul>
+      <li>留，但降级为「证据层」：查数、排序、采购比价用。</li>
+      <li>时间轴负责叙事，表负责查证，两者同一份数据。</li>
+      <li>月报首页从「三件大事」换成「一条轴 + 十帧」。</li>
+    </ul>
+  </div>
+  <div>
+    <h4>要你定的三件事</h4>
+    <ul>
+      <li>轴的粒度：按周分栏（现样张）还是精确到日的刻度线。</li>
+      <li>主线怎么定：我每月给一句「本月主线」的判断，你改还是我定。</li>
+      <li>大事阈值：默认每期 3–5 条★，宁少不多。</li>
+    </ul>
+  </div>
+</div>
+
+</div>
+</body>
+</html>
