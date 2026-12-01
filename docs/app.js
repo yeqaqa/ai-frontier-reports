@@ -117,7 +117,7 @@ function drawParticles(dt){
 
 function drawLabels(released){
   var items = released.map(function(m){ return { m:m, y:Y(m.score) }; }).sort(function(a,b){ return a.y-b.y; });
-  var minGap = 26, ly = items.map(function(i){ return i.y; });
+  var minGap = 40, ly = items.map(function(i){ return i.y; });
   for(var i=1;i<ly.length;i++){ if(ly[i]-ly[i-1] < minGap) ly[i] = ly[i-1] + minGap; }
   ctx.textAlign = "left"; ctx.textBaseline = "alphabetic";
   items.forEach(function(it, i){
@@ -128,9 +128,8 @@ function drawLabels(released){
     }
     ctx.fillStyle = "#EDE9E1"; ctx.font = "600 13.5px " + "Microsoft YaHei,PingFang SC,sans-serif";
     ctx.fillText(it.m.name, x, ty);
-    var w = ctx.measureText(it.m.name).width;
-    ctx.fillStyle = "#7F858C"; ctx.font = "11px Consolas,monospace";
-    ctx.fillText(it.m.score.toFixed(1), x + w + 10, ty - 1);
+    ctx.fillStyle = "#7F858C"; ctx.font = "10.5px Consolas,monospace";
+    ctx.fillText(it.m.score.toFixed(1), x, ty + 15);
   });
 }
 
@@ -204,10 +203,7 @@ function draw(dt){
     var x = X(u.date), y = H - pad.b + 30;
     ctx.fillStyle = hexA(u.color, .8); ctx.beginPath(); ctx.arc(x, y, 2.4, 0, 6.284); ctx.fill();
   });
-  if(anyU){
-    ctx.fillStyle = "#3E434A"; ctx.font = "10px Consolas,monospace"; ctx.textAlign = "left";
-    ctx.fillText("已发布但无第三方实测（不参与排名）", pad.l, H - pad.b + 46);
-  }
+  if(anyU){ /* 图例在右栏，避免与字幕打架 */ }
 }
 
 var last = 0;
