@@ -1,0 +1,14 @@
+AI 前沿速递 · 第 6 期（11-30 → 12-04）
+
+1) Claude 署名论文给出 ℓ² 不变子空间反例，附 Lean 证明（12-02，未评审）
+https://hexagonmath.org/2612.00240v1
+2) OpenAI 200 亿美元融资难关闭，IPO 推迟到 2027 上半年（12-01，FT 转述）
+3) 亚马逊开源 Ergo，配 Trainium3SR 称快约 5 倍（12-01）
+https://www.aboutamazon.com/amazon-ergo
+4) 工信部「智赋万企」：2028 年底服务 2 万家中小企业（12-02）
+https://www.gov.cn/zhengce/zhengceku/202612/content_7087890.htm
+5) 黄仁勋参议院作证，MegaSpeed 转运调查成焦点（12-03）
+https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls
+
+口径：厂商自评分数未独立复现；预印本未经同行评审。全部链接见附件报告。
+站点：https://yeqaqa.github.io/ai-frontier-reports/
