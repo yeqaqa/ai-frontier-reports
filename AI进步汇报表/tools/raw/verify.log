@@ -1,0 +1,19 @@
+{
+ "urls": 102,
+ "bad": 9,
+ "tally": {
+  "0": 7,
+  "403": 2
+ },
+ "items": [
+  "403 https://thehill.com/business/6256191-november-layoffs-71-percent-increase-data-shows",
+  "403 https://banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+  "0 https://cac.gov.cn/yaowen/wxyw/A093602index_1.htm",
+  "0 https://www.reuters.com/legal/transactional/openai-struggles-close-20-billion-fundraise-investor-doubts-grow-ft-reports-2026-12-01/",
+  "0 https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+  "0 https://huggingface.co/deepseek-ai/DeepSeek-Math-V2",
+  "0 https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/",
+  "0 https://www.reuters.com/technology/sap-considers-least-10000-job-cuts-ai-restructuring-bloomberg-reports-2026-11-26/",
+  "0 https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones"
+ ]
+}

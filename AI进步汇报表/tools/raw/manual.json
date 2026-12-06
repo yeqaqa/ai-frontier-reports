@@ -1,0 +1,284 @@
+[
+ {
+  "date": "2026-11-09",
+  "type": "model",
+  "title": "Claude Fable 5.2 与 Mythos 5.2 发布",
+  "vendor": "Anthropic",
+  "detail": "上下文 1M、输出上限 128K；$8/$40，fast mode $16/$80，缓存读 $0.20",
+  "src": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+  "level": "A",
+  "price": "$8/$40"
+ },
+ {
+  "date": "2026-11-16",
+  "type": "model",
+  "title": "阿里发布 Qwen4-Max",
+  "vendor": "Alibaba",
+  "detail": "2.4 万亿总参数、每 token 激活 710 亿，上下文 100 万；官方按量价未公开",
+  "src": "https://www.alibabagroup.com/en-US/document-2060139246777270272",
+  "level": "A"
+ },
+ {
+  "date": "2026-11-17",
+  "type": "model",
+  "title": "OpenAI 发布 GPT-6.2 Astra / Sol",
+  "vendor": "OpenAI",
+  "detail": "Astra 1.05M 上下文、$8/$40；Sol 同门低价 $2/$10",
+  "src": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+  "level": "A",
+  "price": "$8/$40"
+ },
+ {
+  "date": "2026-11-19",
+  "type": "capital",
+  "title": "Anthropic 纳斯达克挂牌 ANT",
+  "vendor": "Anthropic",
+  "detail": "发行价 83 美元，募资 813 亿美元，首日市值 1.8 万亿",
+  "src": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html",
+  "level": "B"
+ },
+ {
+  "date": "2026-11-19",
+  "type": "policy",
+  "title": "美两党议员推 SAFE AI 法案大纲",
+  "vendor": "美国国会",
+  "detail": "三名两党众议员发布前沿 AI 安全立法大纲，要求公开安全框架",
+  "src": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9310",
+  "level": "A"
+ },
+ {
+  "date": "2026-11-23",
+  "type": "model",
+  "title": "智谱发布 GLM-5.4",
+  "vendor": "Z.ai",
+  "detail": "28 层 Loop Transformer 跑两遍，主攻通用编程；仅订阅制，权重未开放",
+  "src": "https://z.ai/blog/glm-5.4",
+  "level": "A"
+ },
+ {
+  "date": "2026-11-24",
+  "type": "model",
+  "title": "Sand.ai 发布 MAGI-2",
+  "vendor": "Sand.ai",
+  "detail": "480B 参数，原生 30 秒 1080P 视频带音频，每秒 0.5 元",
+  "src": "https://finance.sina.com.cn/stock/t/2026-11-25/doc-inizxtsm4327782.shtml",
+  "level": "B"
+ },
+ {
+  "date": "2026-11-24",
+  "type": "capital",
+  "title": "英伟达董事会恢复黄仁勋 CEO",
+  "vendor": "NVIDIA",
+  "detail": "NVDA 涨 31.48% 收 165.05，市值 3.98 万亿，单日增 9520 亿创纪录",
+  "src": "https://feng.ifeng.com/c/8yJ4kVCJpsd",
+  "level": "B"
+ },
+ {
+  "date": "2026-11-24",
+  "type": "labor",
+  "title": "SAP 考虑裁员至少 1 万人",
+  "vendor": "SAP",
+  "detail": "AI 驱动重组，约全球员工 9%，数字未最终确定（路透转彭博）",
+  "src": "https://www.reuters.com/technology/sap-considers-least-10000-job-cuts-ai-restructuring-bloomberg-reports-2026-11-26/",
+  "level": "B"
+ },
+ {
+  "date": "2026-11-25",
+  "type": "model",
+  "title": "OpenAI 开测 Private Inference",
+  "vendor": "OpenAI",
+  "detail": "面向小范围 API 客户的私有推理 alpha，属 Private Intelligence 产品线",
+  "src": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+  "level": "B"
+ },
+ {
+  "date": "2026-11-26",
+  "type": "policy",
+  "title": "八部门《服务贸易发展“十五五”规划》首设 AI 专节",
+  "vendor": "商务部",
+  "detail": "培育 AI 服务贸易新业态，推动云计算与大模型服务出海",
+  "src": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_b44ac1ab877649cd82623973926bd694.html",
+  "level": "A"
+ },
+ {
+  "date": "2026-11-27",
+  "type": "research",
+  "title": "黎曼大证明检查全部跑完",
+  "vendor": "MIT",
+  "detail": "175,187 个文件、1737 万行；两个独立内核接受全部导出证明，仅依赖三条标准公理",
+  "src": "https://math.mit.edu/~drew/grh/",
+  "level": "A"
+ },
+ {
+  "date": "2026-11-27",
+  "type": "model",
+  "title": "DeepSeekMath-V2 开源",
+  "vendor": "DeepSeek",
+  "detail": "685B、Apache 2.0，基座 V3.2-Exp-Base；IMO 2025 六题解五题〔自评〕",
+  "src": "https://huggingface.co/deepseek-ai/DeepSeek-Math-V2",
+  "level": "A"
+ },
+ {
+  "date": "2026-11-27",
+  "type": "policy",
+  "title": "十一部门《分布式数字身份互通互认应用规定》",
+  "vendor": "国家网信办",
+  "detail": "首次把「智能体身份标识」写入身份基础设施，2027-03-01 施行",
+  "src": "https://cac.gov.cn/yaowen/wxyw/A093602index_1.htm",
+  "level": "A"
+ },
+ {
+  "date": "2026-11-27",
+  "type": "research",
+  "title": "公民 AI 素养首次摸底 47.46%",
+  "vendor": "网信办",
+  "detail": "初级及以上 47.46%、高级 4.75%，比数字素养低 17 个百分点",
+  "src": "http://news.cn/20261127/bcceb5611bff4c6eab7963a62ea42a89/c.html",
+  "level": "B"
+ },
+ {
+  "date": "2026-11-27",
+  "type": "capital",
+  "title": "ANT 收 91.88 美元，11-30 纳入 MSCI",
+  "vendor": "MSCI",
+  "detail": "破发后一周反弹 10.98%；11-30 收盘后纳入全球标准指数，12-01 生效",
+  "src": "https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=ZcAS5badq4U",
+  "level": "A"
+ },
+ {
+  "date": "2026-11-27",
+  "type": "capital",
+  "title": "OpenAI 反诉苹果窃取商业机密",
+  "vendor": "OpenAI",
+  "detail": "加州联邦法院反诉，指苹果非法施压供应商；争议在 AI 硬件供应链",
+  "src": "https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/",
+  "level": "B"
+ },
+ {
+  "date": "2026-11-28",
+  "type": "model",
+  "title": "中国电信开源 285B Xing4.1-Preview",
+  "vendor": "中国电信",
+  "detail": "285B 总参 / 激活 17B，1M 上下文，8192 张昇腾 910C + MindSpore",
+  "src": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+  "level": "A"
+ },
+ {
+  "date": "2026-11-29",
+  "type": "research",
+  "title": "Axiom 称证出全实域与 CM 域 ERH",
+  "vendor": "Axiom",
+  "detail": "以三篇已发表定理为前提（conditional），借 Weil 猜想走新路径；未评审",
+  "src": "https://github.com/AxiomMath/erh-totally-real",
+  "level": "A"
+ },
+ {
+  "date": "2026-12-01",
+  "type": "model",
+  "title": "亚马逊开源 Ergo 1.0",
+  "vendor": "Amazon",
+  "detail": "1.1 万亿参数 / 激活 550 亿，$1/$3；配套 Trainium3SR 称快约 5 倍",
+  "src": "https://www.aboutamazon.com/amazon-ergo",
+  "level": "A",
+  "price": "$1/$3"
+ },
+ {
+  "date": "2026-12-01",
+  "type": "capital",
+  "title": "OpenAI 200 亿美元融资难落地",
+  "vendor": "OpenAI",
+  "detail": "投资者对估值存疑，IPO 推迟到 2027 上半年（路透转 FT）",
+  "src": "https://www.reuters.com/legal/transactional/openai-struggles-close-20-billion-fundraise-investor-doubts-grow-ft-reports-2026-12-01/",
+  "level": "B"
+ },
+ {
+  "date": "2026-12-01",
+  "type": "model",
+  "title": "阶跃 Step 5 正式版",
+  "vendor": "阶跃星辰",
+  "detail": "AA 指数 29→40，整轮评测输出 token 减 38%，单任务成本降 36%",
+  "src": "https://www.oschina.net/news/503949",
+  "level": "B"
+ },
+ {
+  "date": "2026-12-01",
+  "type": "model",
+  "title": "DeepSeek 开源昇腾推理代码 DeepInfer",
+  "vendor": "DeepSeek",
+  "detail": "P50 首字 277ms、单流 138 tok/s、每卡每小时 118 元",
+  "src": "https://github.com/deepseek-ai/deepinfer",
+  "level": "A"
+ },
+ {
+  "date": "2026-12-02",
+  "type": "research",
+  "title": "Claude 署名论文给出 ℓ² 不变子空间反例",
+  "vendor": "Anthropic",
+  "detail": "近百年开放问题首次被机器给出反例，附 Lean 形式化；未同行评审",
+  "src": "https://hexagonmath.org/2612.00240v1",
+  "level": "A"
+ },
+ {
+  "date": "2026-12-02",
+  "type": "policy",
+  "title": "工信部启动「智赋万企」",
+  "vendor": "工信部",
+  "detail": "2028 年底服务 2 万家中小企业，首次带量化验收指标",
+  "src": "https://www.gov.cn/zhengce/zhengceku/202612/content_7087890.htm",
+  "level": "A"
+ },
+ {
+  "date": "2026-12-02",
+  "type": "model",
+  "title": "MiniMax M4",
+  "vendor": "MiniMax",
+  "detail": "2.74 万亿参数 / 激活 660 亿，1M 上下文，为国产多芯片设计",
+  "src": "https://www.minimax.io/blog/m4",
+  "level": "A"
+ },
+ {
+  "date": "2026-12-02",
+  "type": "policy",
+  "title": "SAFE AI Act 讨论稿公布",
+  "vendor": "美国国会",
+  "detail": "要求前沿模型接受独立第三方评估",
+  "src": "https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation",
+  "level": "A"
+ },
+ {
+  "date": "2026-12-03",
+  "type": "policy",
+  "title": "黄仁勋参议院作证",
+  "vendor": "NVIDIA",
+  "detail": "唯一列名证人，焦点为芯片经新加坡转运；证实正调查 MegaSpeed",
+  "src": "https://banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+  "level": "A"
+ },
+ {
+  "date": "2026-12-03",
+  "type": "labor",
+  "title": "美国 11 月裁员 7.5 万人",
+  "vendor": "Challenger",
+  "detail": "75,321 人，环比增 71%，为 2022 年以来同期最高",
+  "src": "https://thehill.com/business/6256191-november-layoffs-71-percent-increase-data-shows",
+  "level": "B"
+ },
+ {
+  "date": "2026-12-04",
+  "type": "labor",
+  "title": "高盛：20.8 万裁员归因 AI",
+  "vendor": "Goldman Sachs",
+  "detail": "2023-05 以来 20.8 万裁员归因 AI，数据中心同期新增 31.9 万岗",
+  "src": "https://fortune.com/2026/12/04/goldman-sachs-ai-layoffs-data-center-construction-jobs-adoption-tracker",
+  "level": "B"
+ },
+ {
+  "date": "2026-12-05",
+  "type": "policy",
+  "title": "欧盟拟对 OpenAI、Anthropic 启动 AI Act 调查",
+  "vendor": "欧盟委员会",
+  "detail": "最高罚 3% 营收，尚未见官方确认（C 级线索）",
+  "src": "https://dealroom.co/news/179106-eu-readies-formal-ai-act-probes-into-anthropic-and-openai",
+  "level": "C"
+ }
+]

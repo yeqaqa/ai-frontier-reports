@@ -1,0 +1,614 @@
+[
+ {
+  "date": "2026-12-12-05",
+  "src": "https://dealroom.co/news/179106-eu-readies-formal-ai-act-probes-into-anthropic-and-openai",
+  "title": "欧盟拟对两家美企启动AI Act调查",
+  "lv": "C"
+ },
+ {
+  "date": "2026-12-12-04",
+  "src": "https://fortune.com/2026/12/04/goldman-sachs-ai-layoffs-data-center-construction-jobs-adoption-tracker",
+  "title": "高盛：20.8 万裁员归因 AI",
+  "lv": "B"
+ },
+ {
+  "date": "2026-12-12-03",
+  "src": "https://banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+  "title": "黄仁勋参议院作证",
+  "lv": "A"
+ },
+ {
+  "date": "2026-12-12-03",
+  "src": "https://thehill.com/business/6256191-november-layoffs-71-percent-increase-data-shows",
+  "title": "美国 11 月裁员 7.5 万人",
+  "lv": "B"
+ },
+ {
+  "date": "2026-12-12-02",
+  "src": "https://hexagonmath.org/2612.00240v1",
+  "title": "Claude 署名论文给出 ℓ² 不变子空间反例",
+  "lv": "A"
+ },
+ {
+  "date": "2026-12-12-02",
+  "src": "https://www.gov.cn/zhengce/zhengceku/202612/content_7087890.htm",
+  "title": "工信部启动「智赋万企」",
+  "lv": "A"
+ },
+ {
+  "date": "2026-12-12-02",
+  "src": "https://www.minimax.io/blog/m4",
+  "title": "MiniMax M4",
+  "lv": "A"
+ },
+ {
+  "date": "2026-12-12-02",
+  "src": "https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation",
+  "title": "SAFE AI Act 讨论稿公布",
+  "lv": "A"
+ },
+ {
+  "date": "2026-12-12-02",
+  "src": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+  "title": "OpenAI Dots 向 Plus 开放",
+  "lv": "B"
+ },
+ {
+  "date": "2026-12-12-01",
+  "src": "https://www.aboutamazon.com/amazon-ergo",
+  "title": "亚马逊开源 Ergo 1.0",
+  "lv": "A"
+ },
+ {
+  "date": "2026-12-12-01",
+  "src": "https://www.reuters.com/legal/transactional/openai-struggles-close-20-billion-fundraise-investor-doubts-grow-ft-reports-2026-12-01/",
+  "title": "OpenAI 200 亿美元融资难落地",
+  "lv": "B"
+ },
+ {
+  "date": "2026-12-12-01",
+  "src": "https://www.oschina.net/news/503949",
+  "title": "阶跃 Step 5 正式版",
+  "lv": "B"
+ },
+ {
+  "date": "2026-12-12-01",
+  "src": "https://github.com/deepseek-ai/deepinfer",
+  "title": "DeepSeek 开源昇腾推理代码 DeepInfer",
+  "lv": "A"
+ },
+ {
+  "date": "2026-11-11-29",
+  "src": "https://github.com/AxiomMath/erh-totally-real",
+  "title": "Axiom 称证出全实域与 CM 域 ERH",
+  "lv": "A"
+ },
+ {
+  "date": "2026-11-11-28",
+  "src": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+  "title": "中国电信开源 285B Xing4.1-Preview",
+  "lv": "A"
+ },
+ {
+  "date": "2026-11-11-27",
+  "src": "https://math.mit.edu/~drew/grh/",
+  "title": "黎曼大证明检查全部跑完",
+  "lv": "A"
+ },
+ {
+  "date": "2026-11-11-27",
+  "src": "https://huggingface.co/deepseek-ai/DeepSeek-Math-V2",
+  "title": "DeepSeekMath-V2 开源",
+  "lv": "A"
+ },
+ {
+  "date": "2026-11-11-27",
+  "src": "https://cac.gov.cn/yaowen/wxyw/A093602index_1.htm",
+  "title": "十一部门《分布式数字身份互通互认应用规定》",
+  "lv": "A"
+ },
+ {
+  "date": "2026-11-11-27",
+  "src": "http://news.cn/20261127/bcceb5611bff4c6eab7963a62ea42a89/c.html",
+  "title": "公民 AI 素养首次摸底 47.46%",
+  "lv": "B"
+ },
+ {
+  "date": "2026-11-11-27",
+  "src": "https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=ZcAS5badq4U",
+  "title": "ANT 收 91.88 美元，11-30 纳入 MSCI",
+  "lv": "A"
+ },
+ {
+  "date": "2026-11-11-27",
+  "src": "https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/",
+  "title": "OpenAI 反诉苹果窃取商业机密",
+  "lv": "B"
+ },
+ {
+  "date": "2026-11-11-26",
+  "src": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_b44ac1ab877649cd82623973926bd694.html",
+  "title": "八部门《服务贸易发展“十五五”规划》首设 AI 专节",
+  "lv": "A"
+ },
+ {
+  "date": "2026-11-11-25",
+  "src": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+  "title": "OpenAI 开测 Private Inference",
+  "lv": "B"
+ },
+ {
+  "date": "2026-11-11-24",
+  "src": "https://finance.sina.com.cn/stock/t/2026-11-25/doc-inizxtsm4327782.shtml",
+  "title": "Sand.ai 发布 MAGI-2",
+  "lv": "B"
+ },
+ {
+  "date": "2026-11-11-24",
+  "src": "https://feng.ifeng.com/c/8yJ4kVCJpsd",
+  "title": "英伟达董事会恢复黄仁勋 CEO",
+  "lv": "B"
+ },
+ {
+  "date": "2026-11-11-24",
+  "src": "https://www.reuters.com/technology/sap-considers-least-10000-job-cuts-ai-restructuring-bloomberg-reports-2026-11-26/",
+  "title": "SAP 考虑裁员至少 1 万人",
+  "lv": "B"
+ },
+ {
+  "date": "2026-11-11-23",
+  "src": "https://z.ai/blog/glm-5.4",
+  "title": "智谱发布 GLM-5.4",
+  "lv": "A"
+ },
+ {
+  "date": "2026-11-11-19",
+  "src": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html",
+  "title": "Anthropic 纳斯达克挂牌 ANT",
+  "lv": "B"
+ },
+ {
+  "date": "2026-11-11-19",
+  "src": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9310",
+  "title": "美两党议员推 SAFE AI 法案大纲",
+  "lv": "A"
+ },
+ {
+  "date": "2026-11-11-17",
+  "src": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+  "title": "OpenAI 发布 GPT-6.2 Astra / Sol",
+  "lv": "A"
+ },
+ {
+  "date": "2026-11-11-16",
+  "src": "https://www.alibabagroup.com/en-US/document-2060139246777270272",
+  "title": "阿里发布 Qwen4-Max",
+  "lv": "A"
+ },
+ {
+  "date": "2026-11-11-09",
+  "src": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+  "title": "Claude Fable 5.2 与 Mythos 5.2 发布",
+  "lv": "A"
+ },
+ {
+  "date": "2026-11-11-02",
+  "src": "https://cnbc.com/2026/11/02/marvell-lumentum-ai-deal.html",
+  "title": "Marvell 全股票收购 Lumentum",
+  "lv": "B"
+ },
+ {
+  "date": "2026-10-10-27",
+  "src": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5",
+  "title": "AA 智能指数升级 v5",
+  "lv": "A"
+ },
+ {
+  "date": "2026-10-10-23",
+  "src": "https://www.kimi.ai/blog/kimi-k3-1-pro",
+  "title": "月之暗面开源 Kimi K3.1 Pro",
+  "lv": "A"
+ },
+ {
+  "date": "2026-10-10-22",
+  "src": "https://techcrunch.com/2026/10/22/deepseek-reportedly-raises-15b-days-after-us-restrictions",
+  "title": "DeepSeek 融资约150亿美元",
+  "lv": "B"
+ },
+ {
+  "date": "2026-10-10-20",
+  "src": "https://siliconangle.com/2026/10/20/ai-infrastructure-management-software-startup-asi-hits-3b-valuation-after-raising-325m-in-funding",
+  "title": "ASI 完成3.25亿美元C轮",
+  "lv": "B"
+ },
+ {
+  "date": "2026-10-10-17",
+  "src": "https://api-docs.deepseek.com/news/news261017/",
+  "title": "DeepSeek V4.1 Flash 更新",
+  "lv": "A"
+ },
+ {
+  "date": "2026-10-10-14",
+  "src": "https://cnbc.com/2026/10/14/netflix-layoffs.html",
+  "title": "Netflix 裁员约1000人",
+  "lv": "B"
+ },
+ {
+  "date": "2026-10-10-07",
+  "src": "https://www.anthropic.com/claude-haiku-5-5",
+  "title": "Anthropic 发布 Haiku 5.5",
+  "lv": "A"
+ },
+ {
+  "date": "2026-09-09-29",
+  "src": "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-inaugurates-the-era-of-super-intelligence/",
+  "title": "美行政令改称 AI 为超级智能",
+  "lv": "A"
+ },
+ {
+  "date": "2026-09-09-28",
+  "src": "https://newsroom.amd.com/news/amd-acquire-world-labs",
+  "title": "AMD 82 亿美元收购 World Labs",
+  "lv": "A"
+ },
+ {
+  "date": "2026-09-09-22",
+  "src": "https://www.anthropic.com/news/claude-opus-5-5",
+  "title": "Anthropic 发布 Claude Opus 5.5",
+  "lv": "A"
+ },
+ {
+  "date": "2026-09-09-09",
+  "src": "https://www.gov.ca.gov/2026/09/09/governor-newsom-signs-first-in-the-nation-ai-safeguards-to-protect-californians-calls-on-the-federal-government-to-do-its-part/",
+  "title": "加州签署 AI 审计双法案",
+  "lv": "A"
+ },
+ {
+  "date": "2026-09-09-03",
+  "src": "https://www.cnbc.com/2026/09/03/nvidia-agrees-to-buy-hugging-face-for-almost-13-billion-ai-expansion.html",
+  "title": "英伟达 129 亿美元收购 Hugging Face",
+  "lv": "B"
+ },
+ {
+  "date": "2026-09-09-03",
+  "src": "https://fortune.com/2026/09/03/openai-debuts-gpt-6-astra-computer-use-greg-brockman-says-start-of-agi",
+  "title": "OpenAI 推出 GPT-6 Astra",
+  "lv": "B"
+ },
+ {
+  "date": "2026-09-09-02",
+  "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber",
+  "title": "谷歌推出 Gemini 3.8 Flash 系列",
+  "lv": "A"
+ },
+ {
+  "date": "2026-08-08-13",
+  "src": "https://www.cnbc.com/2026/08/13/databricks-funding-round-190-billion-valuation.html",
+  "title": "Databricks 完成 50 亿美元融资",
+  "lv": "B"
+ },
+ {
+  "date": "2026-08-08-13",
+  "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash",
+  "title": "谷歌发布 Gemini 3.7 Flash",
+  "lv": "A"
+ },
+ {
+  "date": "2026-08-08-12",
+  "src": "https://techcrunch.com/2026/08/12/lovable-confirms-new-13-3b-valuation-raises-another-400m",
+  "title": "Lovable 估值翻倍至 133 亿美元",
+  "lv": "B"
+ },
+ {
+  "date": "2026-08-08-06",
+  "src": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones",
+  "title": "DeepMind 气旋预报多出一天预警",
+  "lv": "A"
+ },
+ {
+  "date": "2026-08-08-03",
+  "src": "https://www.alibabacloud.com/blog/alibaba-unveils-qwen3-8-max-its-largest-and-most-capable-flagship-model-to-date_603420",
+  "title": "阿里发布 2.4 万亿参数 Qwen3.8-Max",
+  "lv": "A"
+ },
+ {
+  "date": "2026-08-08-02",
+  "src": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act",
+  "title": "欧盟 AI 法案执法权正式生效",
+  "lv": "A"
+ },
+ {
+  "date": "2026-07-07-28",
+  "src": "https://www.cnbc.com/2026/07/28/visa-is-cutting-7percent-of-employees-in-efficiency-push-as-ai-reshapes-work.html",
+  "title": "Visa 裁员 7% 转向 AI 提效",
+  "lv": "B"
+ },
+ {
+  "date": "2026-07-07-24",
+  "src": "https://www.anthropic.com/news/claude-opus-5",
+  "title": "Anthropic 发布 Claude Opus 5",
+  "lv": "A"
+ },
+ {
+  "date": "2026-07-07-23",
+  "src": "https://techcrunch.com/2026/07/23/ai-chip-startup-etched-defies-skeptics-hits-10-3b-valuation-from-big-name-investors",
+  "title": "Etched 估值 103 亿美元",
+  "lv": "B"
+ },
+ {
+  "date": "2026-07-07-16",
+  "src": "https://kimi.com/blog/kimi-k3",
+  "title": "月之暗面发布 2.8 万亿参数 Kimi K3",
+  "lv": "A"
+ },
+ {
+  "date": "2026-07-07-16",
+  "src": "https://www.cnbc.com/2026/07/16/fireworks-nvidia-cloud-ai-startup-value.html",
+  "title": "Fireworks 估值 175 亿美元",
+  "lv": "B"
+ },
+ {
+  "date": "2026-07-07-09",
+  "src": "https://openai.com/index/gpt-5-6",
+  "title": "OpenAI 发布 GPT-5.6 三档模型",
+  "lv": "A"
+ },
+ {
+  "date": "2026-07-07-08",
+  "src": "https://www.cnbc.com/2026/07/08/sambanova-ai-chip-funding-valuation.html",
+  "title": "SambaNova 估值升至 110 亿美元",
+  "lv": "B"
+ },
+ {
+  "date": "2026-06-06-30",
+  "src": "https://www.anthropic.com/news/claude-sonnet-5",
+  "title": "Claude Sonnet 5 发布",
+  "lv": "A"
+ },
+ {
+  "date": "2026-06-06-30",
+  "src": "https://www.cognite.com/en/company/newsroom/schneider-electric-announces-agreement-to-acquire-cognite",
+  "title": "施耐德 31 亿美元收购 Cognite",
+  "lv": "A"
+ },
+ {
+  "date": "2026-06-06-12",
+  "src": "https://forum.moonshot.ai/t/here-comes-kimi-k2-7-code-better-coding-with-more-efficiency/441",
+  "title": "Kimi K2.7 Code 开源",
+  "lv": "A"
+ },
+ {
+  "date": "2026-06-06-09",
+  "src": "https://arxiv.org/abs/2606.10651",
+  "title": "快手开源 Keye-VL-2.0",
+  "lv": "A"
+ },
+ {
+  "date": "2026-06-06-08",
+  "src": "https://www.cnbc.com/2026/06/08/openai-confidentially-files-for-ipo-prepping-wall-street-for-ai-debut.html",
+  "title": "OpenAI 秘密递交 IPO",
+  "lv": "B"
+ },
+ {
+  "date": "2026-06-06-04",
+  "src": "https://www.cnbc.com/make-it/2026/06/05/ai-is-now-the-leading-reason-companies-give-for-cutting-jobs-says-new-report-what-that-means-for-workers.html",
+  "title": "5 月裁员逾 9.7 万人",
+  "lv": "B"
+ },
+ {
+  "date": "2026-06-06-02",
+  "src": "https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/",
+  "title": "美签署 EO 14409 促 AI 安全",
+  "lv": "A"
+ },
+ {
+  "date": "2026-06-06-01",
+  "src": "https://www.cnbc.com/2026/06/01/anthropic-ipo-s1-prospectus.html",
+  "title": "Anthropic 秘密递交 IPO",
+  "lv": "B"
+ },
+ {
+  "date": "2026-05-05-29",
+  "src": "https://www.nist.gov/news-events/news/2026/05/nist-expands-ai-consortiums-scope-calls-new-members",
+  "title": "NIST 改组 AI 联盟",
+  "lv": "A"
+ },
+ {
+  "date": "2026-05-05-28",
+  "src": "https://anthropic.com/news/claude-opus-4-8",
+  "title": "Claude Opus 4.8 发布",
+  "lv": "A"
+ },
+ {
+  "date": "2026-05-05-27",
+  "src": "https://nature.com/articles/d41586-026-01686-3",
+  "title": "ESMFold2 绘制十亿蛋白图谱",
+  "lv": "B"
+ },
+ {
+  "date": "2026-05-05-20",
+  "src": "https://alibabacloud.com/blog/qwen3-7-the-agent-frontier_603154",
+  "title": "Qwen3.7-Max 发布",
+  "lv": "A"
+ },
+ {
+  "date": "2026-05-05-19",
+  "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5",
+  "title": "Gemini 3.5 Flash 成全球默认",
+  "lv": "A"
+ },
+ {
+  "date": "2026-05-05-17",
+  "src": "https://www.bostonglobe.com/2026/05/17/business/massachusetts-artificial-intelligence-startup-deal/",
+  "title": "罗氏 10.5 亿美元收购 PathAI",
+  "lv": "B"
+ },
+ {
+  "date": "2026-05-05-05",
+  "src": "https://techcrunch.com/2026/05/05/sap-bets-1-16b-on-18-month-old-german-ai-lab-and-says-yes-to-nemoclaw",
+  "title": "SAP 11.6 亿美元建 AI 实验室",
+  "lv": "B"
+ },
+ {
+  "date": "2026-05-05-01",
+  "src": "https://siliconangle.com/2026/05/01/nebius-acquires-ai-model-optimization-startup-eigen-ai-643m",
+  "title": "Nebius 6.43 亿美元收购 Eigen",
+  "lv": "C"
+ },
+ {
+  "date": "2026-04-04-29",
+  "src": "https://techcrunch.com/2026/04/29/parallel-web-systems-hits-2b-valuation-five-months-after-its-last-big-raise",
+  "title": "Parallel 估值达 20 亿美元",
+  "lv": "B"
+ },
+ {
+  "date": "2026-04-04-24",
+  "src": "https://api-docs.deepseek.com/news/news260424",
+  "title": "DeepSeek-V4 预览版开源",
+  "lv": "A"
+ },
+ {
+  "date": "2026-04-04-23",
+  "src": "https://openai.com/index/introducing-gpt-5-5",
+  "title": "OpenAI 发布 GPT-5.5",
+  "lv": "A"
+ },
+ {
+  "date": "2026-04-04-23",
+  "src": "https://cnbc.com/2026/04/23/meta-will-cut-10percent-of-workforce-as-it-pushes-more-into-ai.html",
+  "title": "Meta 裁员 10% 约八千人",
+  "lv": "B"
+ },
+ {
+  "date": "2026-04-04-22",
+  "src": "https://alibabacloud.com/blog/qwen3-6-max-preview-smarter-sharper-still-evolving_603055",
+  "title": "Qwen3.6-Max-Preview 发布",
+  "lv": "A"
+ },
+ {
+  "date": "2026-04-04-22",
+  "src": "https://cnbc.com/amp/2026/04/22/nvidia-backs-ai-company-vast-data.html",
+  "title": "Vast Data 融资 10 亿美元",
+  "lv": "B"
+ },
+ {
+  "date": "2026-04-04-16",
+  "src": "https://arxiv.org/abs/2604.14518v1",
+  "title": "MindDR 用 30B 模型做深度研究",
+  "lv": "A"
+ },
+ {
+  "date": "2026-04-04-10",
+  "src": "https://www.gov.cn/gongbao/2026/issue_12806/202606/content_7072472.html",
+  "title": "拟人化互动服务管理暂行办法公布",
+  "lv": "A"
+ },
+ {
+  "date": "2026-03-03-31",
+  "src": "https://openai.com/en-US/index/accelerating-the-next-phase-ai",
+  "title": "OpenAI完成1220亿美元融资",
+  "lv": "A"
+ },
+ {
+  "date": "2026-03-03-27",
+  "src": "https://wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
+  "title": "纽约州敲定前沿AI法",
+  "lv": "C"
+ },
+ {
+  "date": "2026-03-03-26",
+  "src": "https://techcrunch.com/2026/03/26/cohere-launches-an-open-source-voice-model-specifically-for-transcription",
+  "title": "Cohere开源语音转写模型",
+  "lv": "B"
+ },
+ {
+  "date": "2026-03-03-16",
+  "src": "https://www.cnbc.com/2026/03/16/meta-nebius-ai-infrastructure.html",
+  "title": "Meta与Nebius签270亿协议",
+  "lv": "B"
+ },
+ {
+  "date": "2026-03-03-11",
+  "src": "https://techcrunch.com/2026/03/11/google-completes-32b-acquisition-of-wiz",
+  "title": "谷歌320亿美元收购Wiz",
+  "lv": "B"
+ },
+ {
+  "date": "2026-03-03-05",
+  "src": "https://openai.com/index/introducing-gpt-5-4",
+  "title": "GPT-5.4原生操作电脑",
+  "lv": "A"
+ },
+ {
+  "date": "2026-02-02-26",
+  "src": "https://www.cnbc.com/2026/02/26/block-laying-off-about-4000-employees-nearly-half-of-its-workforce.html",
+  "title": "Block裁员近半员工",
+  "lv": "B"
+ },
+ {
+  "date": "2026-02-02-12",
+  "src": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+  "title": "Anthropic融资300亿美元",
+  "lv": "A"
+ },
+ {
+  "date": "2026-02-02-05",
+  "src": "https://www.anthropic.com/news/claude-opus-4-6",
+  "title": "Claude Opus 4.6发布",
+  "lv": "A"
+ },
+ {
+  "date": "2026-02-02-05",
+  "src": "https://www.nature.com/articles/s41593-026-02202-6",
+  "title": "脑MRI基础模型BrainIAC",
+  "lv": "A"
+ },
+ {
+  "date": "2026-02-02-02",
+  "src": "https://cnbc.com/2026/02/02/waymo-announced-16-billion-fundraising-round.html",
+  "title": "Waymo融资160亿美元",
+  "lv": "B"
+ },
+ {
+  "date": "2026-02-02-02",
+  "src": "https://www.cnbc.com/2026/02/03/musk-xai-spacex-biggest-merger-ever.html",
+  "title": "SpaceX全股票收购xAI",
+  "lv": "B"
+ },
+ {
+  "date": "2026-01-01-28",
+  "src": "https://www.nature.com/articles/s41586-025-10014-0",
+  "title": "AlphaGenome统一DNA预测模型",
+  "lv": "A"
+ },
+ {
+  "date": "2026-01-01-28",
+  "src": "https://techcrunch.com/2026/01/28/amazon-says-it-is-laying-off-16000-employees",
+  "title": "亚马逊再裁1.6万人",
+  "lv": "B"
+ },
+ {
+  "date": "2026-01-01-17",
+  "src": "https://arxiv.org/abs/2601.11868",
+  "title": "终端智能体基准通过率不足65%",
+  "lv": "A"
+ },
+ {
+  "date": "2026-01-01-14",
+  "src": "https://www.nature.com/articles/s41586-025-09933-9",
+  "title": "AI单次实验测10万基因线路",
+  "lv": "A"
+ },
+ {
+  "date": "2026-01-01-09",
+  "src": "https://cnbc.com/2026/01/09/minimax-hong-kong-ipo-ai-tigers-zhipu.html",
+  "title": "MiniMax港股首日翻倍",
+  "lv": "B"
+ },
+ {
+  "date": "2026-01-01-08",
+  "src": "https://cnbc.com/2026/01/08/china-ai-tiger-goes-ipo-zhipu-hong-kong-debut-openai-knowledge-atlas-hsi-hang-seng-listing.html",
+  "title": "智谱港股上市首日涨13%",
+  "lv": "B"
+ }
+]
