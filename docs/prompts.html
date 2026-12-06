@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>提示词库 · AI 进步</title><link rel="stylesheet" href="style.css?v=13"><link rel="stylesheet" href="prompts.css?v=13"></head>
+<body class="detail">
+<div class="wrap pw">
+<div class="phead"><a class="back" href="index.html">← 回到时间轴</a><a class="back" href="rank.html" style="margin-left:22px">排行表</a></div>
+<div class="ptitle"><h1>提示词库</h1><p>8 个专题 · 24 条可直接用的提示词。把〔〕换成你的材料，整段复制。</p></div>
+<div class="pbar">
+<input id="q" type="search" placeholder="搜关键词：周报 / 报错 / 配色 / 论文…（按 / 聚焦）" autocomplete="off">
+<select id="topic"><option value="">全部专题</option></select>
+<select id="type"><option value="">全部任务类型</option></select>
+<select id="scene"><option value="">全部场景</option></select>
+<button id="reset" type="button">重置</button>
+</div>
+<div class="pstat" id="stat"></div>
+<div id="list" class="plist"></div>
+<div id="empty" class="pempty">没有命中。换个词，或清掉筛选条件。<div id="near"></div></div>
+<div class="pfoot">只收录实际验证过可用性的条目；未覆盖的场景在文末标注「待补充」，不虚构。<br>数据：2026-12-06 · 与《板块三》文档同源 · 复制后可直接粘贴给任意模型</div>
+</div>
+<script src="prompts.js?v=13"></script><script src="prompts-app.js?v=13"></script>
+</body></html>
