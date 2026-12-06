@@ -77,7 +77,7 @@ function drawHistoryZone(){
   ctx.strokeStyle="rgba(255,255,255,.10)"; ctx.lineWidth=1;
   ctx.beginPath(); ctx.moveTo(plotL,aY+.5); ctx.lineTo(seamX,aY+.5); ctx.stroke();
   ctx.fillStyle="#4A4F56"; ctx.font="9.5px Consolas,monospace"; ctx.textAlign="left"; ctx.textBaseline="alphabetic";
-  ctx.fillText("2017 — 2026.08　里程碑（点菱形看事件）", plotL, pad.t-34);
+  ctx.fillText("2017 — 2026.08　里程碑：点菱形看事件", plotL+8, pad.t+20);
   ctx.strokeStyle="rgba(192,138,90,.35)"; ctx.lineWidth=1;
   ctx.beginPath(); ctx.moveTo(seamX+.5,pad.t-30); ctx.lineTo(seamX+.5,aY+22); ctx.stroke();
   ctx.save(); ctx.translate(seamX-6, pad.t+250); ctx.rotate(-Math.PI/2);
@@ -252,6 +252,7 @@ function setFromX(cx){
   if(cx<=seamX){ targetT=SEAMT; return; }
   targetT=clamp(SEAMT+((cx-seamX)/(plotR-seamX))*(ENDT-SEAMT),SEAMT,ENDT);
 }
+function cpos(e){ var r=c.getBoundingClientRect(); return [e.clientX-r.left, e.clientY-r.top]; }
 function pick(cx,cy){
   var best=null,bd=16;
   ms.forEach(function(e){ var d=Math.hypot(cx-X(e.t),cy-e.y); if(d<bd){bd=d;best=e;} });
@@ -259,28 +260,31 @@ function pick(cx,cy){
 }
 window.addEventListener("pointerdown",function(e){
   if(e.target.closest&&(e.target.closest(".row")||e.target.closest("#evt"))) return;
-  dragging=true; moved=0; downX=e.clientX; downY=e.clientY; downAt=Date.now();
-  var hit=pick(e.clientX,e.clientY);
-  if(hit && hit.y && e.clientY>axisY()-6){ return; }
-  setFromX(e.clientX);
+  var p=cpos(e);
+  dragging=true; moved=0; downX=p[0]; downY=p[1]; downAt=Date.now();
+  var hit=pick(p[0],p[1]);
+  if(hit && hit.y && p[1]>axisY()-6){ return; }
+  setFromX(p[0]);
 });
 window.addEventListener("pointermove",function(e){
+  var p=cpos(e);
   if(!dragging){
-    var h=pick(e.clientX,e.clientY);
+    var h=pick(p[0],p[1]);
     hover=h; c.style.cursor=h?"pointer":"default";
     return;
   }
-  moved=Math.max(moved,Math.abs(e.clientX-downX)+Math.abs(e.clientY-downY));
-  setFromX(e.clientX);
+  moved=Math.max(moved,Math.abs(p[0]-downX)+Math.abs(p[1]-downY));
+  setFromX(p[0]);
 });
 window.addEventListener("pointerup",function(e){
   if(!dragging) return; dragging=false;
   var quick=(Date.now()-downAt)<420&&moved<8;
   if(!quick) return;
-  var hit=pick(e.clientX,e.clientY);
+  var p=cpos(e);
+  var hit=pick(p[0],p[1]);
   if(hit){ showEvent(hit); return; }
   var rel=released(),best=null,bb=1e9;
-  rel.forEach(function(m){ var d=Math.hypot(e.clientX-recentX(nowT),e.clientY-Y(m.score)); if(d<bb){bb=d;best=m;} });
+  rel.forEach(function(m){ var d=Math.hypot(p[0]-recentX(nowT),p[1]-Y(m.score)); if(d<bb){bb=d;best=m;} });
   if(best&&bb<46) location.href="model.html?id="+best.id;
 });
 window.showEvent=function(ev){
@@ -295,6 +299,7 @@ document.getElementById("rows").addEventListener("click",function(e){
   location.href="model.html?id="+row.dataset.id;
 });
 window.addEventListener("wheel",function(e){
+  if(window.scrollY>4) return;
   try{ if(e.target.closest&&e.target.closest("#evt")) return; }catch(_){}
   targetT=clamp(targetT+(e.deltaY>0?1:-1)*86400000*.5,SEAMT,ENDT); playing=false;
 },{passive:true});

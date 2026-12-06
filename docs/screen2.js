@@ -89,10 +89,10 @@
   };
 
   var html = '<div id="band2"><div class="b2">' +
-    '<div class="b2head"><div class="k">第二板块 · 数据截至 ' + esc(DATA.updated || "") + " · 编辑判断均单独标注</div>" +
+    '<div class="b2head"><div class="k">继续往下 · 数据截至 ' + esc(DATA.updated || "") + " · 编辑判断均单独标注</div>" +
     "<h2>谁在说 · 谁在赌 · 谁该选</h2>" +
-    '<p class="sub">上半屏看的是<strong>曲线</strong>，这里看的是<strong>曲线背后的人</strong>。先在 2.1 认清楚每个模型适合干什么，' +
-    "再看 2.2 各界怎么读同一件事，然后看 2.3 大佬押的注和到期时间，最后 2.4 一眼看清谁跟谁一派。" +
+    '<p class="sub">上面那条曲线画的是<strong>分数</strong>；从这里往下，是<strong>分数背后的人和事</strong>。2.1 先说每个模型适合干什么，' +
+    "2.2 各界怎么读同一件事，2.3 大佬押了哪些注、什么时候到期，2.4 一眼看清谁跟谁一派。" +
     "所有引语都有人、机构、日期和一条可点的信源；<b>「编者判断」是我的解读，不是事实</b>。</p></div>" +
     secModels() + secVoices() + secBets() + secMap() +
     '<div class="b2foot">信源等级：A＝一手（官方公告、本人原文、监管文件）；B＝主流媒体直报；C＝二手转述或聚合，需交叉核对。' +
@@ -106,10 +106,14 @@
   var cue = document.createElement("div");
   cue.id = "cue";
   cue.innerHTML = "↓ 继续往下：<b>模型能力 · 各界看法 · 大佬赌注 · 分歧地图</b>";
-  document.body.appendChild(cue);
+  (document.getElementById("stage") || document.body).appendChild(cue);
+  cue.addEventListener("click", function () {
+    var b = document.getElementById("band2");
+    if (b) b.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
 
   var onScroll = function () {
-    var s = window.scrollY > window.innerHeight * 0.35;
+    var s = window.scrollY > 40;
     document.body.classList.toggle("scrolled", s);
     cue.style.opacity = s ? "0" : "1";
   };
