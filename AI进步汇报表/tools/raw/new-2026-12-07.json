@@ -1,0 +1,47 @@
+[
+ {
+  "date": "2026-12-04",
+  "type": "模型",
+  "title": "阿里开源 Qwen4-35B-A3B",
+  "vendor": "阿里",
+  "detail": "35B 总参 / 3B 激活，1M 上下文，Apache 2.0，笔电可跑",
+  "src": "https://huggingface.co/blog/qwen4",
+  "lv": "A"
+ },
+ {
+  "date": "2026-12-04",
+  "type": "资本",
+  "title": "OpenAI 四季度营收低于目标近 20%",
+  "vendor": "OpenAI",
+  "detail": "年化收入约 500 亿美元停滞，同期 Anthropic 反超",
+  "src": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+  "lv": "B"
+ },
+ {
+  "date": "2026-12-04",
+  "type": "政策",
+  "title": "DeepSeek 发布系统性风险管理政策",
+  "vendor": "深度求索",
+  "detail": "12 页政策，四风险域三级，L2/L3 开源需 7 人伦理委员会批准",
+  "src": "https://global.chinadaily.com.cn/a/202612/04/WS6b128127e4b03ebf851a05ae.html",
+  "lv": "A"
+ },
+ {
+  "date": "2026-12-05",
+  "type": "政策",
+  "title": "欧盟拟对 OpenAI 与 Anthropic 启动 AI Act 正式程序",
+  "vendor": "欧盟委员会",
+  "detail": "针对智能体越界，信息请求已回复，尚未公开立案",
+  "src": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+  "lv": "B"
+ },
+ {
+  "date": "2026-12-05",
+  "type": "研究",
+  "title": "OpenAI 称 AI 证伪光滑四维 Poincaré 猜想",
+  "vendor": "OpenAI",
+  "detail": "六篇手稿，构造无穷多互不同胚的四维球面，一处已 Lean 核验，未评审",
+  "src": "https://github.com/openai/math",
+  "lv": "A"
+ }
+]

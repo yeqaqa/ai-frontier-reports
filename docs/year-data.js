@@ -1,5 +1,5 @@
 window.YEAR = {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "months": [
   {
    "m": "2026-12",
@@ -8,11 +8,20 @@ window.YEAR = {
     {
      "d": "12-05",
      "type": "政策",
-     "t": "欧盟拟对两家美企启动AI Act调查",
-     "detail": "拟对 OpenAI、Anthropic 启动正式调查，最高罚3%营收，未核实",
+     "t": "欧盟拟对 OpenAI 与 Anthropic 启动 AI Act 正式程序",
+     "detail": "针对智能体越界，信息请求已回复，尚未公开立案",
      "v": "欧盟委员会",
-     "lv": "C",
-     "src": "https://dealroom.co/news/179106-eu-readies-formal-ai-act-probes-into-anthropic-and-openai"
+     "lv": "B",
+     "src": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
+    },
+    {
+     "d": "12-05",
+     "type": "研究",
+     "t": "OpenAI 称 AI 证伪光滑四维 Poincaré 猜想",
+     "detail": "六篇手稿，构造无穷多互不同胚的四维球面，一处已 Lean 核验，未评审",
+     "v": "OpenAI",
+     "lv": "A",
+     "src": "https://github.com/openai/math"
     },
     {
      "d": "12-04",
@@ -22,6 +31,33 @@ window.YEAR = {
      "v": "Goldman Sachs",
      "lv": "B",
      "src": "https://fortune.com/2026/12/04/goldman-sachs-ai-layoffs-data-center-construction-jobs-adoption-tracker"
+    },
+    {
+     "d": "12-04",
+     "type": "模型",
+     "t": "阿里开源 Qwen4-35B-A3B",
+     "detail": "35B 总参 / 3B 激活，1M 上下文，Apache 2.0，笔电可跑",
+     "v": "阿里",
+     "lv": "A",
+     "src": "https://huggingface.co/blog/qwen4"
+    },
+    {
+     "d": "12-04",
+     "type": "资本",
+     "t": "OpenAI 四季度营收低于目标近 20%",
+     "detail": "年化收入约 500 亿美元停滞，同期 Anthropic 反超",
+     "v": "OpenAI",
+     "lv": "B",
+     "src": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+    },
+    {
+     "d": "12-04",
+     "type": "政策",
+     "t": "DeepSeek 发布系统性风险管理政策",
+     "detail": "12 页政策，四风险域三级，L2/L3 开源需 7 人伦理委员会批准",
+     "v": "深度求索",
+     "lv": "A",
+     "src": "https://global.chinadaily.com.cn/a/202612/04/WS6b128127e4b03ebf851a05ae.html"
     },
     {
      "d": "12-03",

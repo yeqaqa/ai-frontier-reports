@@ -1,0 +1,11 @@
+【AI 前沿速递 · 第 7 期】12-04 → 12-07
+
+1. 阿里开源 Qwen4-35B-A3B：35B/3B 激活、100 万上下文、Apache 2.0，笔记本能跑。https://huggingface.co/blog/qwen4
+2. OpenAI 四季度营收低于目标近 20%，年化约 500 亿美元停在原地；Anthropic 已反超。
+3. 12-04 美股 AI 抛售：标普 −1.47%、纳指 −2.37%、英伟达 −7.8%，一周涨幅抹平。
+4. DeepSeek 发布系统性风险管理政策：最强模型开源要过 7 人伦理委员会，开源候选按「去掉防护」状态评测。
+5. OpenAI 称 AI 证伪光滑四维 Poincaré 猜想：六篇手稿＋一处 Lean 核验，整体未评审。
+6. 欧盟准备对 OpenAI/Anthropic 启动首个 AI Act 正式程序（已回信息请求，尚未立案）；英国同日拒绝新立法。
+
+排行：Fable 5.2 64.8 / Astra 62.2 / Neon 61.0，本周无变动（AA 智能指数 v5.0.1）。
+全文 + 站点：https://yeqaqa.github.io/ai-frontier-reports/

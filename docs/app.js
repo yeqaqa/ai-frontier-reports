@@ -1,7 +1,7 @@
 (function(){
 var D = window.DATA, MS = window.MILESTONES || [], c = document.getElementById("c"), ctx = c.getContext("2d");
 var SEAMT = +new Date("2026-09-01T00:00:00");
-var ENDT  = +new Date("2026-11-30T23:59:59");
+var ENDT  = +new Date((D.range && D.range[1]) || "2026-11-30T23:59:59");
 var Y0 = 2017, NY = 10;
 var W=0,H=0,dpr=1,pad={l:64,r:500,t:200,b:242},plotL=64,plotR=0,seamX=0,histSeg=0;
 var S0=D.scoreDomain[0], S1=D.scoreDomain[1];
@@ -95,6 +95,10 @@ function drawRecentAxis(){
     ctx.fillStyle="#3A3E44"; ctx.font="9.5px Consolas,monospace"; ctx.textAlign="center"; ctx.textBaseline="top";
     ctx.fillText((dd.getMonth()+1)+"."+p2(dd.getDate()), x, aY+9);
   }
+  var ed=new Date(ENDT);
+  ctx.strokeStyle="rgba(255,255,255,.18)"; ctx.beginPath(); ctx.moveTo(plotR-.5,aY); ctx.lineTo(plotR-.5,aY+5); ctx.stroke();
+  ctx.fillStyle="#5A5F66"; ctx.font="9.5px Consolas,monospace"; ctx.textAlign="right"; ctx.textBaseline="top";
+  ctx.fillText((ed.getMonth()+1)+"."+p2(ed.getDate()), plotR, aY+9);
   ctx.fillStyle="#2E3338"; ctx.font="10px 'Microsoft YaHei',sans-serif"; ctx.textAlign="center"; ctx.textBaseline="alphabetic";
   ctx.fillText("9–10 月：本库从 11 月才开始收集", (seamX+recentX(+new Date("2026-11-01T00:00:00")))/2, pad.t+22);
   if(!models.some(function(m){return nowT>=m.date;})){
