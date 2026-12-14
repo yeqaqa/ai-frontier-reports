@@ -197,10 +197,10 @@ function syncDOM(){
     meta.innerHTML="拖不回 9 月以前　<i>|</i>　历史区只放事件，不放分数";
   } else if(rel.length){
     lead.innerHTML="第 1 名 · <b>"+rel[0].name+"</b>　"+rel[0].vendor;
-    meta.innerHTML="AA v5.0.1　"+rel[0].score.toFixed(1)+" 分"+(rel[1]?"　领先第 2 名 "+(rel[0].score-rel[1].score).toFixed(1)+" 分":"");
+    meta.innerHTML="AA 指数　"+rel[0].score.toFixed(1)+" 分"+(rel[1]?"　领先第 2 名 "+(rel[0].score-rel[1].score).toFixed(1)+" 分":"");
   } else {
     lead.innerHTML="这段时间还没有第三方实测";
-    meta.textContent="AA v5.0.1";
+    meta.textContent="AA 指数";
   }
   document.getElementById("mCount").textContent=rel.length;
   document.getElementById("eCount").textContent=events.filter(function(e){return e.t<=nowT;}).length;

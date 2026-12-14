@@ -20,7 +20,7 @@
     }).join("");
     var unm = (DATA.unmeasured || []).map(function (m) { return esc(m.name) + "（" + esc(m.vendor) + "）"; }).join(" · ");
     return '<section class="sec" id="s-models"><div class="sh"><span class="n">2.1</span><h3>模型能力：先看它适合干什么</h3>' +
-      '<span class="tip">排名口径 AA 智能指数 v5.0.1（第三方）· 价格取官方</span></div>' +
+      '<span class="tip">排名口径 AA 智能指数（11 月 v5.0.1，12-11 起 v5.0.2）· 价格取官方</span></div>' +
       '<div class="mgrid">' + cards + "</div>" +
       (unm ? '<p class="unm"><b>已发布但无第三方实测（本页不给分数，也不估算）</b>' + unm + "</p>" : "") + "</section>";
   };
