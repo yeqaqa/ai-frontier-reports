@@ -1,17 +1,30 @@
-// 数据源：AI 前沿速递 第 1–5 期（2026-11-03 → 11-30）+ 月度《AI 进步汇报表 2026-11》
+// 数据源：AI 前沿速递 第 1–9 期（2026-11-03 → 12-14）+ 月度《AI 进步汇报表 2026-11》
 // 每个数字都能回溯到一条一手信源；无第三方实测的模型单独成组，不猜测分数。
 window.DATA = {
-  range: ["2026-11-01", "2026-12-07T23:59:59"],
-  now: "2026-12-07",
-  updated: "2026-12-07",
+  range: ["2026-11-01", "2026-12-14T09:00:00"],
+  now: "2026-12-14",
+  updated: "2026-12-14",
   scoreDomain: [40, 68],
-  yLabel: "AA 智能指数 v5.0.1（第三方，C 级来源：benchleader 汇总，非 AA 原站直读）",
+  yLabel: "AA 智能指数（第三方汇总；11 月各点为 v5.0.1，12-11 起为 v5.0.2，跨版本不做减法）",
   vendors: {
     Anthropic: "#C08A5A", OpenAI: "#7FA8A0", Google: "#6D8CC4", "阿里": "#C9A227",
     "腾讯": "#7A9A6B", "智谱": "#9B85B8", "深度求索": "#8FB6C9", "中国电信": "#B08A9C",
-    "蚂蚁": "#A0B08A", "Sand.ai": "#C0A080", "月之暗面": "#9E9E9E"
+    "蚂蚁": "#A0B08A", "Sand.ai": "#C0A080", "月之暗面": "#9E9E9E", "Meta": "#8C9BA5"
   },
   models: [
+    { id: "gpt-6-3-astra", name: "GPT-6.3 Astra", vendor: "OpenAI", date: "2026-12-11", score: 64.0,
+      price: "$8 / $40", cache: "输入 $0.40", ctx: "1,050,000（输出上限 128K）", tag: "单任务 $4.40", level: "A", delta: null,
+      src: "https://openai.com/index/introducing-gpt-6-3-astra/",
+      events: [
+        ["2026-12-11", "发布", "AA v5.0.2 64.0；Terminal-Bench 4.1 67.3%，单任务 $4.40"],
+        ["2026-12-11", "能力变化", "首次直接理解动作与声音；API 提速 25%"]
+      ] },
+    { id: "muse-ember-1-1", name: "Muse Ember 1.1", vendor: "Meta", date: "2026-12-08", score: 40.8,
+      price: "未获取", cache: "—", ctx: "未公开", tag: "每任务 $0.077", level: "A", delta: null,
+      src: "https://research.meta.ai/blog/muse-ember-1-1",
+      events: [
+        ["2026-12-08", "发布", "AA v5.0.2 40.8；单任务 $0.077，比 1.0 低 34%"]
+      ] },
     { id: "fable-5-2", name: "Claude Fable 5.2", vendor: "Anthropic", date: "2026-11-09", score: 64.8,
       price: "$8 / $40", cache: "读 $0.20", ctx: "1M（输出上限 128K）", tag: "本月最强", level: "A",
       src: "https://docs.anthropic.com/en/docs/about-claude/models",
@@ -61,7 +74,8 @@ window.DATA = {
     { id: "magi-2", name: "MAGI-2", vendor: "Sand.ai", date: "2026-11-25", note: "480B，30 秒 1080P 带音频" },
     { id: "ds-math-v2", name: "DeepSeekMath-V2", vendor: "深度求索", date: "2026-11-27", note: "685B，Apache 2.0" },
     { id: "xing-4-1", name: "Xing4.1-Preview", vendor: "中国电信", date: "2026-11-28", note: "285B，8192 张昇腾 910C" },
-    { id: "qwen4-35b-a3b", name: "Qwen4-35B-A3B", vendor: "阿里", date: "2026-12-04", note: "35B/3B 激活，1M，Apache 2.0" }
+    { id: "qwen4-35b-a3b", name: "Qwen4-35B-A3B", vendor: "阿里", date: "2026-12-04", note: "35B/3B 激活，1M，Apache 2.0" },
+    { id: "nano-banana-3", name: "Nano Banana 3", vendor: "Google", date: "2026-12-08", note: "图像模型，局部编辑不动场景" }
   ],
   events: [
     ["2026-11-04", "腾讯 Hy4 正式版上线", "首次加入视觉与 computer use"],
@@ -90,6 +104,13 @@ window.DATA = {
     ["2026-12-04", "美股 AI 抛售", "纳指 −2.37%，英伟达 −7.8%"],
     ["2026-12-05", "DeepSeek 发布风险管理政策", "最强模型开源要过 7 人伦理委员会"],
     ["2026-12-05", "欧盟拟启动 AI Act 程序", "针对 agent 越界，两家已回 RFI"],
-    ["2026-12-05", "OpenAI 称证伪四维 Poincaré", "六篇手稿，一处 Lean 核验，未评审"]
+    ["2026-12-05", "OpenAI 称证伪四维 Poincaré", "六篇手稿，一处 Lean 核验，未评审"],
+    ["2026-12-08", "Meta Muse Ember 1.1 发布", "AA v5.0.2 40.8，单任务 $0.077"],
+    ["2026-12-08", "Google Nano Banana 3 发布", "局部编辑不动场景，多轮不漂移"],
+    ["2026-12-09", "中央经济工作会议召开", "12-10 闭幕，部署「人工智能+」实质落地"],
+    ["2026-12-10", "Amodei 获评 TIME 年度人物", "同日 60 Minutes 播出"],
+    ["2026-12-10", "黄仁勋众议院闭门作证", "10 天内第三次到国会，议员公开批评"],
+    ["2026-12-11", "GPT-6.3 Astra 发布", "AA v5.0.2 64.0，单任务 $4.40"],
+    ["2026-12-12", "NeurIPS 2026 闭幕", "投稿 30,709、接收 7,900、25.7%"]
   ]
 };

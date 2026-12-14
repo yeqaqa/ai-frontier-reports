@@ -1,10 +1,55 @@
 window.YEAR = {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "months": [
   {
    "m": "2026-12",
    "note": "本月进行中",
    "items": [
+    {
+     "d": "12-12",
+     "type": "资本",
+     "t": "Anthropic 将于 12-21 纳入纳斯达克 100",
+     "detail": "被动资金生效；11-19 挂牌价 $83",
+     "v": "Anthropic",
+     "lv": "B",
+     "src": "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/"
+    },
+    {
+     "d": "12-12",
+     "type": "研究",
+     "t": "NeurIPS 2026 闭幕",
+     "detail": "投稿 30,709、接收 7,900、接收率 25.7%（第三方统计）",
+     "v": "NeurIPS",
+     "lv": "C",
+     "src": "https://csconfstats.xoveexu.com/conferences/neurips/2026/"
+    },
+    {
+     "d": "12-11",
+     "type": "模型",
+     "t": "OpenAI 发布 GPT-6.3 Astra",
+     "detail": "AA v5.0.2 64.0；Terminal-Bench 4.1 67.3%、单任务 $4.40",
+     "v": "OpenAI",
+     "lv": "A",
+     "src": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "d": "12-10",
+     "type": "政策",
+     "t": "中央经济工作会议部署「人工智能+」",
+     "detail": "前三季度 GDP +4.6%，新动能贡献超四成",
+     "v": "国务院",
+     "lv": "A",
+     "src": "https://www.news.cn/politics/leaders/20261210/42d1d25494a24ccd9e37e8e6ffc1f057/c.html"
+    },
+    {
+     "d": "12-08",
+     "type": "模型",
+     "t": "Meta 发布 Muse Ember 1.1",
+     "detail": "AA v5.0.2 40.8，单任务 $0.077，比 1.0 低 34%（厂商图表）",
+     "v": "Meta",
+     "lv": "A",
+     "src": "https://research.meta.ai/blog/muse-ember-1-1"
+    },
     {
      "d": "12-05",
      "type": "政策",
