@@ -1,0 +1,13 @@
+AI 前沿速递 · 第 10 期（12-18 周五档）
+时间窗 12-14 09:00 → 12-18 14:12
+
+1) Google 发布 Gemini Titanium 网络安全模型（12-16）：仅向过审伙伴开放；Mandiant 模拟称可逐字节重建 99.05% 独立程序（上一代<1%）、37 漏洞测试网 2 小时内拿下全部已知提权路径（关联方自评）。
+2) Anthropic 开放 Claude Conjectures（12-17）：数百条生物候选发现、开放目录 + 最高 1 亿美元资助，均待验证。
+3) OpenAI 在 Mac 上线 Skydive（12-14）：语音/文字直控电脑，官方称比现有 computer use 快 10 倍以上；海外 Plus 与全球 Business Premium 先行。
+4) 参议院银行委员会 12-17 质询商务部长 Lutnick：芯片出口管制失守（The Verge）。
+5) OpenAI 企业报告（12-15）：企业 AI 使用翻倍，头部与中位公司差距从 4.9 倍扩至 8.1 倍（自报）。
+6) Meta 路易斯安那数据中心 7 座燃气电厂获批（12-16），撞上 BAAJA 成本分摊新规。
+7) 研究：OpenAI「动态怪机器编程」用 GPT-6 Cyber 驱动 NGINX HTTP/2 实时堆破坏利用（12-15）。
+
+全文与信源：github.com/yeqaqa/ai-frontier-reports
+排行：Fable 5.2 64.8 第 1，GPT-6.3 Astra 64.0 第 2，Neon 61.0 第 3（周五档未更新站点）。
