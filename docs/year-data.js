@@ -1,10 +1,55 @@
 window.YEAR = {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "months": [
   {
    "m": "2026-12",
    "note": "本月进行中",
    "items": [
+    {
+     "d": "12-20",
+     "type": "政策",
+     "t": "Anthropic 限制 Claude 预训练用途",
+     "detail": "下一代 Opus 拦截预训练数据、分词器、架构与优化器",
+     "v": "Anthropic",
+     "lv": "A",
+     "src": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+     "d": "12-19",
+     "type": "研究",
+     "t": "OpenAI 宣称解出 BSD 猜想",
+     "detail": "900 页手稿 + Lean 证明，未经独立验证",
+     "v": "OpenAI",
+     "lv": "B",
+     "src": "https://github.com/openai/math/blob/main/history.md#december-19-2026"
+    },
+    {
+     "d": "12-18",
+     "type": "模型",
+     "t": "Google 发布 Gemini Helium",
+     "detail": "输出 token 比 Hydrogen 少 40%+，部分编程成本最多降 30%（厂商自估）",
+     "v": "Google",
+     "lv": "A",
+     "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+     "d": "12-18",
+     "type": "资本",
+     "t": "Anthropic 市值首破 2 万亿美元",
+     "detail": "收盘涨 12%；11-19 上市时市值 1.8 万亿美元",
+     "v": "Anthropic",
+     "lv": "B",
+     "src": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+    },
+    {
+     "d": "12-18",
+     "type": "政策",
+     "t": "美商务部实体清单新增 47 家公司",
+     "detail": "含 Megaspeed 印尼业务，部分位于中国",
+     "v": "美国商务部",
+     "lv": "B",
+     "src": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+    },
     {
      "d": "12-12",
      "type": "资本",

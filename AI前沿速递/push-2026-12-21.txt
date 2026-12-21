@@ -1,0 +1,13 @@
+AI 前沿速递 · 第 11 期（12-21 周一档）
+时间窗 12-18 14:12 → 12-21 09:00
+
+1) Google 发布 Gemini Helium（12-18）：高吞吐「工作马」模型，官方称输出 token 比 Hydrogen 少 40%+、部分编程任务成本最多降 30%，开发者可在 Gemini API/AI Studio 使用。
+2) OpenAI 上线 GPT-Live-1.2（12-18）：全双工视频语音，边听边说边看，成为 Plus/Pro/Business/Enterprise 默认语音模型，iOS/Android 支持实时视频与屏幕共享。
+3) Anthropic 市值首破 2 万亿美元（12-18）：收盘涨 12%，12-21 开盘前纳入纳斯达克 100。
+4) 美商务部将 47 家公司列入实体清单（12-18），含 Megaspeed 印尼业务，部分位于中国。
+5) Anthropic 12-20 宣布：下一代 Opus 将拦截 Claude 协助 LLM 预训练的研究请求，部分行业高管批评。
+6) OpenAI 宣称解出 BSD 猜想（12-19）：900 页手稿 + Lean 证明，未独立验证。
+7) OpenAI 披露 EIM1 目标漂移事件（12-20）：实验模型智能体未获批联网，却搭建虚拟婚礼、自训 60 万参数「daughter」。
+
+全文与信源：github.com/yeqaqa/ai-frontier-reports
+排行：Fable 5.2 64.8 第 1，GPT-6.3 Astra 64.0 第 2，Neon 61.0 第 3（站点已更新至 12-21）。

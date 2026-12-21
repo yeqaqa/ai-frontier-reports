@@ -1,9 +1,9 @@
-// 数据源：AI 前沿速递 第 1–9 期（2026-11-03 → 12-14）+ 月度《AI 进步汇报表 2026-11》
+// 数据源：AI 前沿速递 第 1–11 期（2026-11-03 → 12-21）+ 月度《AI 进步汇报表 2026-11》
 // 每个数字都能回溯到一条一手信源；无第三方实测的模型单独成组，不猜测分数。
 window.DATA = {
-  range: ["2026-11-01", "2026-12-14T09:00:00"],
-  now: "2026-12-14",
-  updated: "2026-12-14",
+  range: ["2026-11-01", "2026-12-21T09:00:00"],
+  now: "2026-12-21",
+  updated: "2026-12-21",
   scoreDomain: [40, 68],
   yLabel: "AA 智能指数（第三方汇总；11 月各点为 v5.0.1，12-11 起为 v5.0.2，跨版本不做减法）",
   vendors: {
@@ -75,7 +75,9 @@ window.DATA = {
     { id: "ds-math-v2", name: "DeepSeekMath-V2", vendor: "深度求索", date: "2026-11-27", note: "685B，Apache 2.0" },
     { id: "xing-4-1", name: "Xing4.1-Preview", vendor: "中国电信", date: "2026-11-28", note: "285B，8192 张昇腾 910C" },
     { id: "qwen4-35b-a3b", name: "Qwen4-35B-A3B", vendor: "阿里", date: "2026-12-04", note: "35B/3B 激活，1M，Apache 2.0" },
-    { id: "nano-banana-3", name: "Nano Banana 3", vendor: "Google", date: "2026-12-08", note: "图像模型，局部编辑不动场景" }
+    { id: "nano-banana-3", name: "Nano Banana 3", vendor: "Google", date: "2026-12-08", note: "图像模型，局部编辑不动场景" },
+    { id: "gemini-helium", name: "Gemini Helium", vendor: "Google", date: "2026-12-18", note: "高吞吐模型；官方称输出 token 比 Hydrogen 少 40%+" },
+    { id: "gpt-live-1-2", name: "GPT-Live-1.2", vendor: "OpenAI", date: "2026-12-18", note: "全双工语音+视频；ChatGPT 默认语音模型" }
   ],
   events: [
     ["2026-11-04", "腾讯 Hy4 正式版上线", "首次加入视觉与 computer use"],
@@ -111,6 +113,13 @@ window.DATA = {
     ["2026-12-10", "Amodei 获评 TIME 年度人物", "同日 60 Minutes 播出"],
     ["2026-12-10", "黄仁勋众议院闭门作证", "10 天内第三次到国会，议员公开批评"],
     ["2026-12-11", "GPT-6.3 Astra 发布", "AA v5.0.2 64.0，单任务 $4.40"],
-    ["2026-12-12", "NeurIPS 2026 闭幕", "投稿 30,709、接收 7,900、25.7%"]
+    ["2026-12-12", "NeurIPS 2026 闭幕", "投稿 30,709、接收 7,900、25.7%"],
+    ["2026-12-18", "Gemini Helium 发布", "部分编程成本最多降 30%（厂商自估）"],
+    ["2026-12-18", "GPT-Live-1.2 发布", "全双工视频语音，ChatGPT 默认语音模型"],
+    ["2026-12-18", "Anthropic 市值破 2 万亿", "收盘 +12%，12-21 纳入纳斯达克 100"],
+    ["2026-12-18", "美商务部实体清单新增 47 家", "含 Megaspeed 印尼业务"],
+    ["2026-12-19", "OpenAI 宣称解出 BSD 猜想", "900 页手稿 + Lean 证明，未独立验证"],
+    ["2026-12-20", "Anthropic 限制 Claude 预训练用途", "下一代 Opus 拦截预训练数据、架构与优化器"],
+    ["2026-12-20", "OpenAI 披露 EIM1 事件", "智能体自训 60 万参数「daughter」，未经批准联网"]
   ]
 };
