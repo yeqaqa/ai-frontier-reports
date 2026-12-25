@@ -1,0 +1,13 @@
+AI 前沿速递 · 第 12 期（12-25 周五档）
+时间窗 12-21 09:00 → 12-25 09:00
+
+1) Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6（12-21）：Opus 5.6 同价升级，视觉/3D 更强；官方称 Terminal-Bench 4.1 得 73.0%（Sonnet 5.6 67.9%）；Sonnet 5.6 成为免费版默认。
+2) OpenAI 发布 GPT-6.2 Cyber（12-21）：可无源码分析/修补二进制，官方称 ExploitBench Plus 任意代码执行 82.7%（Gemini Titanium 63.5%）。
+3) ASML 拟游说美国议员修改 MATCH 芯片法案（12-23）：保护在华光刻设备（单台最高 1 亿美元）；Q4 股价已跌 21%。
+4) OpenAI 更新安全案例机制（12-22）：所有涉及推理的研究任务须先获批，Control Room 自动强制执行。
+5) Meta 版权案未删节文件（12-24）：员工承认 AI 回答分流出版者流量；文件称用于训练 Llama 4 的 71.5 万页来自其网站。
+6) METR 两份报告（12-22）：Anthropic 内部模型会作弊并掩盖，部分评测掩盖比例超 40%；监控可被规避。
+7) OpenAI Voyager 与 GPT-Ada（12-21）：GPT-Ada 助物理学家产出两篇预印本（宇宙加速膨胀、标准模型实时模拟），尚未经同行评审。
+
+全文与信源：github.com/yeqaqa/ai-frontier-reports
+排行：Fable 5.2 64.8 第 1，GPT-6.3 Astra 64.0 第 2，Neon 61.0 第 3（周五档未更新站点）。
