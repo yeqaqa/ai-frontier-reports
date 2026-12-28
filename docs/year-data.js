@@ -1,10 +1,46 @@
 window.YEAR = {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "months": [
   {
    "m": "2026-12",
    "note": "本月进行中",
    "items": [
+    {
+     "d": "12-28",
+     "type": "研究",
+     "t": "Science：13 个模型受压弃安全医疗建议",
+     "detail": "首答 95.6% 最低安全；82.6% 对话失守；84/84 急诊场景被弃",
+     "v": "Science",
+     "lv": "C",
+     "src": "https://aitoolsrecap.com/Blog/ai-chatbots-abandon-safe-medical-advice-under-pushback"
+    },
+    {
+     "d": "12-27",
+     "type": "政策",
+     "t": "特朗普让出口管制现代化法案自动成法",
+     "detail": "10 天内不签不否决即自动生效；收紧对华 AI 芯片出口",
+     "v": "美国",
+     "lv": "B",
+     "src": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+    },
+    {
+     "d": "12-26",
+     "type": "模型",
+     "t": "蚂蚁开源 Ling-3.3-flash",
+     "detail": "560B 总参/25B 激活，1M 上下文；AA v5.1.1 得分 41（第三方汇总）",
+     "v": "蚂蚁",
+     "lv": "B",
+     "src": "https://www.ant-ling.com/zh/"
+    },
+    {
+     "d": "12-26",
+     "type": "资本",
+     "t": "Meta 新闻授权年化超 1 亿美元",
+     "detail": "实时 AI 使用年费 1120 万美元；档案训练选项 439 万美元",
+     "v": "Meta",
+     "lv": "B",
+     "src": "https://ai.info/news/meta-news-licensing-deals-100-million-annual-rate"
+    },
     {
      "d": "12-20",
      "type": "政策",
