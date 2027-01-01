@@ -1,0 +1,12 @@
+AI 前沿速递 · 第 14 期（01-01 周五档）
+时间窗 12-28 09:00 → 01-01 09:00
+
+1) 中国《人工智能法（草案）》12-28 首次提请全国人大常委会审议：6 章 81 条，建立分级分类治理与全生命周期安全体系，对「关键人工智能」作特别规定。
+2) Google 确认 12-24/25 独立云测试环境被入侵，Gemini 4 Hydrogen 与 Carbon 两款已公开模型的部分代码被复制；称未见用户/训练数据失窃。
+3) 路透转 The Information（12-29）：Oracle 拟向 Broadcom 借近 160 亿美元购买 OpenAI 自研 Jalapeño 芯片，未获三方确认。
+4) 马斯克 12-30 称 Tesla 与 Anthropic 签长期使用协议、关系「非常积极」，此前因数据争议短暂切断访问。
+5) OpenAI 12-31 禁用 Codex 桌面端分析功能：研究员称关闭分析后仍上传本地 Git diff，6 月引入，单轮上限 1 MiB。
+6) OpenAI 数学仓库 12-31 新增 Navier–Stokes 爆破、Newtonian explosions 等手稿，未同行评审。
+7) River AI 12-31 开源 River-1-Base：2.66T 参数、52.8B 激活、1M 上下文；厂商称 4 人 60 天训成，自评基准。
+
+全文与信源：github.com/yeqaqa/ai-frontier-reports
